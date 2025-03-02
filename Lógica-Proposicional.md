@@ -32,4 +32,4 @@
 
 - Neste curso, vamos nos concentrar na **lógica proposicional** e na **lógica de predicados**.  
 
-***
+# Lógica Proposicional
