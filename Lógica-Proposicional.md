@@ -52,3 +52,18 @@
 | Que horas são? | Não é uma sentença declarativa |
 | Estudem com afinco para a prova | Não é uma sentença declarativa |
 | x + 2 = 3 | Não é verdadeira nem falsa, pois _x_ é desconhecido |
+
+***
+
+- Nós usamos letras para denotar **variáveis proposicionais**, ou seja, variáveis que representam proposições: 
+<p align=center><em>p, q, r, s, t,</em> ...</p>  
+
+- O **valor de verdade** de uma proposição pode ser:  
+
+    - **verdadeiro**, denotado por V (verdadeiro) ou T (do inglês _true_), ou  
+
+    - **falso**, denotado por F (falso ou, em inglês, _false_).  
+
+- A área da lógica que lida com proposições é chamada de **lógica proposicional** ou **cálculo proposicional**.  
+
+    - A lógica proposicional foi formalizada pela primeira vez pelo filósofo grego Aristóteles no século IV a.C.
