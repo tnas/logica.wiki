@@ -32,7 +32,7 @@
 
 - Neste curso, vamos nos concentrar na **lógica proposicional** e na **lógica de predicados**.  
 
-# Lógica Proposicional
+# Proposições
 
 - Uma **proposição** é uma sentença declarativa (ou seja, uma sentença que faz uma afirmação) que pode ser <ins>verdadeira</ins> ou <ins>falsa</ins>, mas <ins>não ambas</ins>.
 
@@ -44,3 +44,11 @@
 | Paris é capital da Inglaterra | Falsa |
 | 1 + 1 = 2 | Verdadeira |
 | 2 + 2 $\le$ 3 | Falsa |
+
+- **Exemplo 2:** As seguintes sentenças declarativas <ins>não são proposições</ins>:
+
+| Proposição | É Proposição? |
+| ------- | ----------- |
+| Que horas são? | Não é uma sentença declarativa |
+| Estudem com afinco para a prova | Não é uma sentença declarativa |
+| x + 2 = 3 | Não é verdadeira nem falsa, pois _x_ é desconhecido |
