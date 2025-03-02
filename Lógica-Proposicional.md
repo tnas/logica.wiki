@@ -81,7 +81,18 @@
         - implicação (implica),  
         - implicação dupla (implica duplamente).
 
-# Conectivos Lógicos
+# Conectivos Lógicos e Tabela da Verdade
+
+- Quando nós avaliamos a <ins>verdade</ins> ou <ins>falsidade</ins> de uma proposição, nós atribuímos a ela o rótulo _verdadeiro_ ou _falso_ e esse rótulo é chamado de **valor da verdade**.
+
+- **Tabela da Verdade:** Mecanismo para sumarizar todas as possibilidades de rótulo das proposições atômicas e de suas composições por conectivos lógicos.
+
+| Proposição Atômica | Proposição Atômica | Proposição Composta |
+| :----------------: | :----------------: | :-----------------: |
+| P | Q | P _conectivo lógico_ Q |
+| F | F | Resultado de F _conectivo lógico_ F |
+| V | F | Resultado de V _conectivo lógico_ F |
+| V | V | Resultado de V _conectivo lógico_ V |
 
 ## Negação
 
