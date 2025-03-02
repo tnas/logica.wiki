@@ -27,3 +27,9 @@
 | 3. escrita de programas de computador | 7. processamento de linguagem natural |
 | 4. inteligência artificial | 8. ... | 
 
+
+- A lógica se divide em vários tipos: lógica proposicional, lógica de predicados, lógica de ordem superior, lógicas não-clássicas (como intuicionista e linear), etc.  
+
+- Neste curso, vamos nos concentrar na **lógica proposicional** e na **lógica de predicados**.  
+
+***
