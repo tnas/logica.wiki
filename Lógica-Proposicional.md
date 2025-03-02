@@ -90,6 +90,7 @@
 | P | Q | P _conectivo lógico_ Q |
 | :----------------: | :----------------: | :-----------------: |
 | F | F | Resultado de F _conectivo lógico_ F |
+| F | V | Resultado de F _conectivo lógico_ V |
 | V | F | Resultado de V _conectivo lógico_ F |
 | V | V | Resultado de V _conectivo lógico_ V |
 
