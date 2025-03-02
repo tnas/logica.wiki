@@ -37,6 +37,7 @@
 - Uma **proposição** é uma sentença declarativa (ou seja, uma sentença que faz uma afirmação) que pode ser <ins>verdadeira</ins> ou <ins>falsa</ins>, mas <ins>não ambas</ins>.
 
 - **Exemplo 1:** As seguintes sentenças declarativas são proposições:
+
 | Proposição | Verdadeira ou Falsa? |
 | ------- | ----------- |
 | Curitiba é a capital do Paraná | Verdadeira |
