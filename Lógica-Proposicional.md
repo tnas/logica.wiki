@@ -80,3 +80,29 @@
         - disjunção (ou),  
         - implicação (implica),  
         - implicação dupla (implica duplamente).
+
+# Conectivos Lógicos
+
+## Negação
+
+## Conjunção
+
+## Disjunção
+
+### Ou inclusivo vs. Ou exclusivo
+
+### Ou exclusivo
+
+## Proposições Condicionais
+
+### Linguagem Natural
+
+### Conversa, Contrapositiva e Inversa
+
+## Proposições Bicondicionais
+
+# Tabela da Verdade de Proposições Compostas
+
+# Precedência de Operadores Lógicos
+
+# Operadores Lógicos bit-a-bit
