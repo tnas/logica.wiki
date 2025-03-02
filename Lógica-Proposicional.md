@@ -67,3 +67,16 @@
 - A área da lógica que lida com proposições é chamada de **lógica proposicional** ou **cálculo proposicional**.  
 
     - A lógica proposicional foi formalizada pela primeira vez pelo filósofo grego Aristóteles no século IV a.C.
+
+# Proposições Atômicas e Compostas
+
+- **Proposições atômicas** são aquelas que não podem ser expressas em termos de proposições mais simples.  
+
+- **Proposições compostas** podem ser criadas ao se combinarem proposições já existentes.  
+
+    - A combinação de proposições é feita usando **operadores lógicos** ou **conectivos lógicos**, como:  
+        - negação (não),
+        - conjunção (e),  
+        - disjunção (ou),  
+        - implicação (implica),  
+        - implicação dupla (implica duplamente).
