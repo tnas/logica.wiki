@@ -87,9 +87,8 @@
 
 - **Tabela da Verdade:** Mecanismo para sumarizar todas as possibilidades de rótulo das proposições atômicas e de suas composições por conectivos lógicos.
 
-| Proposição Atômica | Proposição Atômica | Proposição Composta |
-| :----------------: | :----------------: | :-----------------: |
 | P | Q | P _conectivo lógico_ Q |
+| :----------------: | :----------------: | :-----------------: |
 | F | F | Resultado de F _conectivo lógico_ F |
 | V | F | Resultado de V _conectivo lógico_ F |
 | V | V | Resultado de V _conectivo lógico_ V |
