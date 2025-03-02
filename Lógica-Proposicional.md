@@ -15,3 +15,15 @@
 - As regras da lógica dão significado preciso a afirmacões matemáticas.
 
     - Elas são essenciais na construção de **demonstrações matemáticas**.
+
+***
+
+- A lógica é fundamental em aplicações em Ciência da Computação:
+
+| Aplicações  | Aplicações |
+| -------- | --------- |
+| 1. projeto de computadores e desenhos de circuitos | 5. demonstração automática de teoremas |Ap
+| 2. especificação de sistemas | 6. verificação da correção de programas |
+| 3. escrita de programas de computador | 7. processamento de linguagem natural |
+| 4. inteligência artificial | 8. ... | 
+
