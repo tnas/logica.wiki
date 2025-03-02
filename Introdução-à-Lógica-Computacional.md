@@ -20,6 +20,6 @@ Nas definições acima, alguns termos merecem destaque:
 
 - Mas, no momento, é suficiente dizer que a intuição de “lógica” pode ser capturada informalmente como:
 
-<p align=center>“_A lógica é o método de raciocinar corretamente._”</p>
+<p align=center>“A lógica é o método de raciocinar corretamente.”</p>
 
 Basicamente, é isso que vamos fazer neste curso: aprender a raciocinar corretamente, com especial atenção à computação!
