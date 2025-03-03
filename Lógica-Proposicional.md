@@ -230,6 +230,16 @@
 
 ### Ou exclusivo
 
+- O **ou exclusivo** de duas proposições *p* e *q*, denotado por *p ⊕ q*, é a afirmação:  
+
+    - *"ou p ou q".*  
+
+    - O ou exclusivo *p ⊕ q* é verdadeiro quando exatamente um entre *p* e *q* é verdadeiro, e é falso em caso contrário.  
+
+    - É comum ler *p ⊕ q* como *“p xor q”* (do inglês $e\underline{x}clusive$ $\underline{or}$).  
+
+- **Tabela da verdade** para o ou exclusivo *p ⊕ q* de duas proposições *p* e *q*:
+
 ## Proposições Condicionais
 
 ### Linguagem Natural
