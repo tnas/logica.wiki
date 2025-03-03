@@ -98,7 +98,7 @@
 
 ## Negação
 
-- A **negação** de uma proposição _p_, denotada por ¬p (ou também ~p, ∼p, !p), é a afirmação: 
+- A **negação** de uma proposição _p_, denotada por ¬p (ou também $\overline{p}$, ∼p, !p), é a afirmação: 
  
     - *"Não é o caso de que p."*
 
