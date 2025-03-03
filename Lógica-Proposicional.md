@@ -184,7 +184,7 @@
 
 ***
 
-- **Exemplo 1** Sejam as proposições: 
+- **Exemplo 1:** Sejam as proposições: 
 
     - *p*: “O celular de Paramahansa é azul”,  
 
@@ -195,6 +195,38 @@
     - Alternativamente, *p ∨ q* é: “O celular de Paramahansa é azul ou é novo.”
 
 ### Ou inclusivo vs. Ou exclusivo
+
+- A palavra “ou” tem dois significados diferentes em linguagem natural.  
+
+- O conectivo “ou” da disjunção corresponde ao significado de **ou inclusivo**, em que a disjunção é verdadeira <ins>se ao menos uma</ins> das proposições é verdadeira.  
+
+- **Exemplo 1:** A disjunção *“Você pode se matricular nesta disciplina se tiver cursado Cálculo ou Programação”* significa que podem se matricular na disciplina:  
+
+    - alunos que cursaram apenas Cálculo, 
+ 
+    - alunos que cursaram apenas Programação,  
+
+    - alunos que cursaram ambos Cálculo e Programação.  
+
+        - Esta é uma <ins>disjunção inclusiva</ins>.
+
+***
+
+- O outro significado de “ou” corresponde ao **ou exclusivo**, em que a disjunção é verdadeira se exatamente uma das proposições é verdadeira.  
+
+- **Exemplo 1:** Se você ler na entrada de um conjunto de salas de cinema:  
+
+    - “O ingresso dá direito a assistir à sessão de *Star Wars* ou à sessão de *O Senhor dos Anéis*.”  
+
+    - Você entende que pode:
+  
+        - escolher assistir à sessão de *Star Wars*, mas não à de *O Senhor dos Anéis*, 
+ 
+        - escolher assistir à sessão de *O Senhor dos Anéis*, mas não à de *Star Wars*,  
+
+        - mas você não pode assistir a ambas as sessões de *Star Wars* e de *O Senhor dos Anéis*.  
+
+    - Esta é uma <ins>disjunção exclusiva</ins>.
 
 ### Ou exclusivo
 
