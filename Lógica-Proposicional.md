@@ -94,7 +94,24 @@
 | V | F | Resultado de V _conectivo lógico_ F |
 | V | V | Resultado de V _conectivo lógico_ V |
 
+***
+
 ## Negação
+
+- A **negação** de uma proposição _p_, denotada por ¬p (ou também ~p, ∼p, !p), é a afirmação: 
+ 
+    - *"Não é o caso de que p."*
+
+    - Lê-se a proposição ¬p como *"não p"*.  
+
+    - O valor de verdade de ¬p é o oposto do valor de verdade de *p*.  
+
+- **Tabela da verdade** para a negação ¬p de uma proposição *p*:
+
+| P | ¬P |
+| -- | -- |
+| V | F |
+| F | V |
 
 ## Conjunção
 
