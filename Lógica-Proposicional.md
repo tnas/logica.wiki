@@ -165,8 +165,34 @@
 
     - *q*: “Hoje vou sair”.
 
-
 ## Disjunção
+
+- A **disjunção** de duas proposições *p* e *q*, denotada por *p ∨ q*, é a afirmação:  
+
+    - *"p ou q".*  
+
+    - A disjunção *p ∨ q* é verdadeira quando ao menos um entre *p* e *q* é verdadeiro, e é falsa em caso contrário.  
+
+- **Tabela da verdade** para a disjunção *p ∨ q* de duas proposições *p* e *q*:
+
+| P | Q | P ∨ Q |
+| :----: | :----: | :---: |
+| F | F | F |
+| F | V | V |
+| V | F | V |
+| V | V | V |
+
+***
+
+- **Exemplo 1** Sejam as proposições: 
+
+    - *p*: “O celular de Paramahansa é azul”,  
+
+    - *q*: “O celular de Paramahansa é novo”.  
+
+    - A disjunção *p ∨ q* é:  “O celular de Paramahansa é azul ou o celular de Paramahansa é novo.”  
+
+    - Alternativamente, *p ∨ q* é: “O celular de Paramahansa é azul ou é novo.”
 
 ### Ou inclusivo vs. Ou exclusivo
 
