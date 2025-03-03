@@ -113,6 +113,27 @@
 | V | F |
 | F | V |
 
+***
+
+- **Exemplo 1: ** Seja a proposição  
+
+    - *p*: “O computador do Thiago roda Linux.”  
+
+    - A negação ¬p é: “Não é o caso de que o computador do Thiago rode Linux.”  
+
+    - Forma alternativa da negação ¬p: “O computador do Thiago não roda Linux.”  
+
+
+- **Exemplo 2:** Seja a proposição
+  
+    - *q*: “Cristiane tem pelo menos 25 anos.”  
+
+    - A negação ¬q é: “Não é o caso de que Cristiane tenha pelo menos 25 anos.”  
+
+    - Forma alternativa da negação ¬q: “Cristiane não tem pelo menos 25 anos.”  
+
+    - Mais uma forma de negação ¬q: “Cristiane tem menos de 25 anos.”
+
 ## Conjunção
 
 ## Disjunção
