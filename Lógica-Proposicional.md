@@ -147,6 +147,25 @@
 | V | F | F |
 | V | V | V |
 
+***
+
+- **Exemplo 1:** Sejam as proposições:
+  
+    - *p*: “Hoje é sábado”,  
+
+    - *q*: “Vou fazer o jantar”.  
+
+    - A conjunção *p ∧ q* é:  “Hoje é sábado e vou fazer o jantar.”  
+
+- Às vezes, em linguagem natural, usamos “mas” para significar conjunção:  
+
+- **Exemplo 2:** A proposição “Hoje chove, mas vou sair” é a conjunção *p ∧ q* das proposições:  
+
+    - *p*: “Hoje chove”
+
+    - *q*: “Hoje vou sair”.
+
+
 ## Disjunção
 
 ### Ou inclusivo vs. Ou exclusivo
