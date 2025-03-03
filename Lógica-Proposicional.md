@@ -184,7 +184,7 @@
 
 ***
 
-- **Exemplo 1:** Sejam as proposições: 
+- **Exemplo:** Sejam as proposições: 
 
     - *p*: “O celular de Paramahansa é azul”,  
 
@@ -200,7 +200,7 @@
 
 - O conectivo “ou” da disjunção corresponde ao significado de **ou inclusivo**, em que a disjunção é verdadeira <ins>se ao menos uma</ins> das proposições é verdadeira.  
 
-- **Exemplo 1:** A disjunção *“Você pode se matricular nesta disciplina se tiver cursado Cálculo ou Programação”* significa que podem se matricular na disciplina:  
+- **Exemplo:** A disjunção *“Você pode se matricular nesta disciplina se tiver cursado Cálculo ou Programação”* significa que podem se matricular na disciplina:  
 
     - alunos que cursaram apenas Cálculo, 
  
@@ -214,7 +214,7 @@
 
 - O outro significado de “ou” corresponde ao **ou exclusivo**, em que a disjunção é verdadeira se exatamente uma das proposições é verdadeira.  
 
-- **Exemplo 1:** Se você ler na entrada de um conjunto de salas de cinema:  
+- **Exemplo:** Se você ler na entrada de um conjunto de salas de cinema:  
 
     - “O ingresso dá direito a assistir à sessão de *Star Wars* ou à sessão de *O Senhor dos Anéis*.”  
 
@@ -239,6 +239,23 @@
     - É comum ler *p ⊕ q* como *“p xor q”* (do inglês $e\underline{x}clusive$ $\underline{or}$).  
 
 - **Tabela da verdade** para o ou exclusivo *p ⊕ q* de duas proposições *p* e *q*:
+
+| P | Q | P ⊕ Q |
+| :----: | :----: | :---: |
+| F | F | F |
+| F | V | V |
+| V | F | V |
+| V | V | F |
+
+***
+
+- **Exemplo:** Sejam as proposições
+
+    - *p* : “Eu vou à festa hoje”,  
+
+    - *q* : “Eu vou ficar em casa hoje”.  
+
+    - O ou exclusivo *p* ⊕ *q* é:  “Hoje ou eu vou à festa, ou eu vou ficar em casa.”
 
 ## Proposições Condicionais
 
