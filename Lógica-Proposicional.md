@@ -132,6 +132,21 @@
 
 ## Conjunção
 
+- A **conjunção** de duas proposições *p* e *q*, denotada por *p ∧ q*, é a afirmação:  
+
+    - *"p e q".*  
+
+    -A conjunção *p ∧ q* é verdadeira quando ambos *p* e *q* são verdadeiros, e é falsa em caso contrário.  
+
+- **Tabela da verdade** para a conjunção *p ∧ q* de duas proposições *p* e *q*:
+
+| P | Q | P ∧ Q |
+| :----: | :----: | :---: |
+| F | F | F |
+| F | V | F |
+| V | F | F |
+| V | V | V |
+
 ## Disjunção
 
 ### Ou inclusivo vs. Ou exclusivo
