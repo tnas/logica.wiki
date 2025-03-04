@@ -385,6 +385,14 @@ Logo, se eu não ganhar o prêmio, a proposição condicional é **verdadeira po
 
 ### Conversa, Contrapositiva e Inversa
 
+- Dada uma implicação *p* $\to$ *q*:
+  
+    - sua **oposta** ou **conversa** é a implicação *q* $\to$ *p*,  
+
+    - sua **contrapositiva** é a implicação $\neg$ *q* $\to$ $\neg$ *p*,
+  
+    - sua **inversa** é a implicação $\neg$ *p* $\to$ $\neg$ *q*.
+
 ## Proposições Bicondicionais
 
 # Tabela da Verdade de Proposições Compostas
