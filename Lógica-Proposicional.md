@@ -361,6 +361,28 @@ Logo, se eu não ganhar o prêmio, a proposição condicional é **verdadeira po
     - “*q* sempre que *p*”  
     - “*q* segue de *p*”
 
+***
+
+- **Exemplo:** Sejam as proposições:  
+
+    - *p* : “Está fazendo sol.”  
+
+    - *q* : “Eu vou ao clube.”  
+
+A implicação *p* → *q* pode ser escrita em linguagem natural como:  
+
+    - “Se estiver fazendo sol, eu vou ao clube.” 
+ 
+    - “Estar fazendo sol é condição suficiente para eu ir ao clube.”
+  
+    - “Eu vou ao clube a menos que não esteja fazendo sol.”  
+
+    - “O fato de eu ir ao clube segue do fato de estar fazendo sol.”
+  
+    - “Eu vou ao clube sempre que faz sol.”  
+
+    - “Faz sol somente se eu vou ao clube.”
+
 ### Conversa, Contrapositiva e Inversa
 
 ## Proposições Bicondicionais
