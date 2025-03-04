@@ -417,6 +417,18 @@ Logo, se eu não ganhar o prêmio, a proposição condicional é **verdadeira po
 
 ## Proposições Bicondicionais
 
+- A **afirmação bicondicional** ou **implicação dupla** de duas proposições *p* $\leftrightarrow$ *q* é a afirmação: 
+ 
+    - *"p se, e somente se, q."*  
+
+    - A afirmação bicondicional *p* $\leftrightarrow$ *q* é verdadeira quando *p* e *q* têm o mesmo valor de verdade, e é falsa em caso contrário.  
+
+- Em linguagem natural, é comum expressar *p* $\leftrightarrow$ *q* como:  
+
+    - *"p é necessário e suficiente para q."*
+
+    - *"p sse q."* (Note que usamos “sse” com dois “s”.) (Em inglês, usa-se “iff” com dois “f”.)
+
 # Tabela da Verdade de Proposições Compostas
 
 # Precedência de Operadores Lógicos
