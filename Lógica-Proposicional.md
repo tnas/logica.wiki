@@ -393,6 +393,28 @@ Logo, se eu não ganhar o prêmio, a proposição condicional é **verdadeira po
   
     - sua **inversa** é a implicação $\neg$ *p* $\to$ $\neg$ *q*.
 
+- **Exemplo:** Seja a proposição:  
+
+    - *"Bruno vai bem na prova sempre que estuda com afinco."*  
+
+    - Esta implicação pode ser escrita como *p* $\to$ *q*, onde:
+  
+        - *p* é a proposição *"Bruno estuda com afinco"*, e  
+
+        - *q* é a proposição *"Bruno vai bem na prova"*.  
+
+    - A **conversa** *q* $\to$ *p* é a proposição:  
+
+        - *"Se Bruno foi bem na prova, então ele estudou com afinco."*  
+
+    - A **contrapositiva** $\neg$ *q* $\to \neg$ *p* é a proposição: 
+ 
+        - *"Se Bruno não foi bem na prova, então ele não estudou com afinco."*  
+
+    - A **inversa** $\neg$ *p* $\to \neg$ *q* é a proposição:
+  
+        - *"Se Bruno não estudou com afinco, então ele não foi bem na prova."*
+
 ## Proposições Bicondicionais
 
 # Tabela da Verdade de Proposições Compostas
