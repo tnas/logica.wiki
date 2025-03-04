@@ -300,6 +300,50 @@
 
         - Dizemos que, neste caso, a implicação é verdadeira **por vacuidade**, pois a premissa é falsa.
 
+***
+
+- **Exemplo 1:** Considere a implicação abaixo.  
+
+    - “Se eu ganhar o prêmio, eu vou dar uma festa.”  
+
+A proposição condicional só é **falsa** no caso em que eu ganho o prêmio e, mesmo assim, não dou uma festa.  
+
+Se eu não ganhar o prêmio, eu posso dar uma festa ou não, sem assim quebrar minha promessa.  
+
+Logo, se eu não ganhar o prêmio, a proposição condicional é **verdadeira por vacuidade**, independentemente de eu dar ou não uma festa.
+
+***
+
+- Na lógica proposicional, o valor de verdade da implicação *p* → *q* só depende do valor de verdade de p e q, e **não de seu significado**.  
+
+    - Ao contrário do uso da implicação em linguagem natural, não existe necessariamente uma noção de “causa e efeito” entre *p* e *q*.  
+
+- A implicação lógica *p* → *q* apenas representa uma noção de **“não-deterioração” da verdade**:
+
+    - *“A conclusão q é no mínimo tão verdadeira quanto a premissa p.”*
+
+    - Note que a implicação só é **falsa** quando “A conclusão q for menos verdadeira que a premissa p”, ou seja, quando p for verdadeiro e q for falso.
+
+***
+
+- **Exemplo 2:** Vamos analisar se as implicações abaixo são verdadeiras ou falsas.  
+
+    - *“Se o sol emite luz, então queijos são laticínios.”*  
+
+        - Proposição **verdadeira**: premissa e conclusão verdadeiras.  
+
+    - *“Se 2 + 2 = 3, o Atlântico é um oceano de Fanta Uva.”*
+  
+        - Proposição **verdadeira**: premissa e conclusão falsas.  
+
+    - *“Se a semana tem 7 dias, Curitiba é a capital do Brasil.”*
+  
+        - Proposição **falsa**: premissa verdadeira e conclusão falsa.  
+
+    - *“Se 6 é primo, então águias conseguem voar.”*  
+
+        - Proposição **verdadeira**: premissa falsa e conclusão verdadeira.
+
 ### Linguagem Natural
 
 ### Conversa, Contrapositiva e Inversa
