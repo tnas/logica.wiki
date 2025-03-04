@@ -259,6 +259,47 @@
 
 ## Proposições Condicionais
 
+- Sejam *p* e *q* proposições.  
+
+    - A **afirmação condicional** ou **implicação** *p* → *q* é a afirmação *“se p, então q”*.  
+
+    - A afirmação condicional *p* → *q* é falsa quando *p* é verdadeira e *q* é falsa, e a afirmação é verdadeira em caso contrário.  
+
+- Na afirmação condicional *p* → *q*:
+
+    - *p* é chamada de **hipótese**, **antecedente** ou **premissa**, 
+
+    - *q* é chamada de **conclusão** ou **consequente**.
+
+- **Tabela da verdade** para a proposição condicional *p* → *q* envolvendo duas proposições *p* e *q*:
+
+| P | Q | P → Q |
+| :----: | :----: | :---: |
+| F | F | V |
+| F | V | V |
+| V | F | F |
+| V | V | F |
+
+- A afirmação condicional *p* → *q* é falsa quando *p* é verdadeira e *q* é falsa, e a afirmação é verdadeira caso contrário.
+
+***
+
+- A implicação *p* → *q* pode ser entendida como uma promessa:  
+
+    - *“Se você me garantir p, eu te garanto q.”*  
+
+- A promessa só é quebrada (ou falsa) quando: 
+
+    - você me garantir *p* e eu não te garantir *q* em troca.  
+
+- A promessa é mantida (ou verdadeira) quando:  
+
+    - você me garante *p* e eu te garanto *q*, ou
+  
+    - você não me garante *p* (e, neste caso, eu sou livre para te garantir *q* ou não, sem quebrar a promessa).  
+
+        - Dizemos que, neste caso, a implicação é verdadeira **por vacuidade**, pois a premissa é falsa.
+
 ### Linguagem Natural
 
 ### Conversa, Contrapositiva e Inversa
