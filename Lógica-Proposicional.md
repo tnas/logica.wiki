@@ -346,6 +346,21 @@ Logo, se eu não ganhar o prêmio, a proposição condicional é **verdadeira po
 
 ### Linguagem Natural
 
+- Implicações aparecem na matemática e na linguagem natural em diversas formas.  
+
+- A afirmação condicional *p* → *q* pode ser expressa como:  
+    - “se *p*, então *q*”  
+    - “se *p*, *q*”  
+    - “*q* se *p*”  
+    - “*q* quando *p*”  
+    - “*p* é suficiente para *q*”  
+    - “*q* é necessário para *p*”  
+    - “*q* a menos que ¬*p*”  
+    - “*p* implica *q*”  
+    - “*p* somente se *q*”  
+    - “*q* sempre que *p*”  
+    - “*q* segue de *p*”
+
 ### Conversa, Contrapositiva e Inversa
 
 ## Proposições Bicondicionais
