@@ -369,7 +369,7 @@ Logo, se eu não ganhar o prêmio, a proposição condicional é **verdadeira po
 
     - *q* : “Eu vou ao clube.”  
 
-A implicação *p* → *q* pode ser escrita em linguagem natural como:  
+- A implicação *p* → *q* pode ser escrita em linguagem natural como:  
 
     - “Se estiver fazendo sol, eu vou ao clube.” 
  
