@@ -429,6 +429,19 @@ Logo, se eu não ganhar o prêmio, a proposição condicional é **verdadeira po
 
     - *"p sse q."* (Note que usamos “sse” com dois “s”.) (Em inglês, usa-se “iff” com dois “f”.)
 
+***
+
+- **Tabela da verdade** para a implicação dupla *p* $\leftrightarrow$ *q* entre duas proposições *p* e *q*:
+
+p | q | p $\leftrightarrow$ q
+-- | -- | --
+V | V | V
+V | F | F
+F | V | F
+F | F | V
+
+- A proposição bicondicional *p* $\leftrightarrow$ *q* é verdadeira sempre que ambos *p* $\to$ *q* e *q* $\to$ *p* são verdadeiros, e ela é falsa em caso contrário.
+
 # Tabela da Verdade de Proposições Compostas
 
 # Precedência de Operadores Lógicos
