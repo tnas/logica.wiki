@@ -444,6 +444,21 @@ F | F | V
 
 # Tabela da Verdade de Proposições Compostas
 
+- Nós introduzimos a negação e os conectivos lógicos de disjunção, conjunção, ou exclusivo, implicação e implicação dupla.  
+
+- Nós podemos usar esses operadores para expressar proposições cada vez mais complexas.  
+
+- Para determinar o valor de verdade de proposições compostas, podemos usar **tabelas da verdade**.
+
+- **Exemplo:** Tabela da verdade para a expressão (*p* $\vee \neg$ *q*) $\to$ (*p* $\wedge$ *q*):
+
+p | q | ¬q | p ∨ ¬q | p ∧ q | (p ∨ ¬q) → (p ∧ q)
+:--: | :--: | :--: | :--: | :--: | :--: 
+V | V | F | V | V | V
+V | F | V | V | F | F
+F | V | F | F | F | V
+F | F | V | V | F | F
+
 # Precedência de Operadores Lógicos
 
 # Operadores Lógicos bit-a-bit
