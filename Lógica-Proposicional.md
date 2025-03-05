@@ -481,3 +481,20 @@ sobre a soma. Por exemplo:
 3. ¬p ∨ q ↔ p → q equivale a ((¬p) ∨ q) ↔ (p → q).  
 
 # Operadores Lógicos bit-a-bit
+
+- Computadores representam informação usando **bits**, que são dígitos binários 0 ou 1.  
+
+    - O bit 1 representa V (verdadeiro), e o bit 0 representa F (falso).  
+
+- Conectivos lógicos podem ser utilizados para operar sobre **variáveis booleanas**, cujos valores são bits.
+
+    - A conjunção é chamada de **AND**, a disjunção é chamada de **OR**, e o "ou exclusivo" é chamado de **XOR** (*exclusive or*).  
+
+- **Tabela-verdade** para os operadores AND, OR e XOR.
+  
+x | y | x AND y | x OR y | x XOR y  
+:--: | :--: | :--: | :--: | :--: 
+0 | 0 | 0 | 0 | 0 
+0 | 1 | 0 | 1 | 1 
+1 | 0 | 0 | 1 | 1 
+1 | 1 | 1 | 1 | 0 
