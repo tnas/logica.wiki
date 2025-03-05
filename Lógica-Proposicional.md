@@ -461,4 +461,23 @@ F | F | V | V | F | F
 
 # Precedência de Operadores Lógicos
 
+- Note que a aritmética básica adota a seguinte precedência de operadores: a exponenciação tem precedência sobre a multiplicação, que tem precedência  
+sobre a soma. Por exemplo:  
+
+    - 5 + 4 × 3² = 5 + (4 × (3²)) = 5 + (4 × 9) = 5 + 36 = 41.  
+
+- Da mesma forma, em uma proposição composta, a ordem de avaliação dos operadores é:  
+
+1) Negação: ¬  
+2) Conjunção: ∧  
+3) Disjunção: ∨  
+4) Implicação: →  
+5) Implicação dupla: ↔  
+
+- Exemplos:  
+
+1. p ∨ ¬q ∧ r equivale a p ∨ ((¬q) ∧ r).  
+2. p → q ∨ r equivale a p → (q ∨ r).  
+3. ¬p ∨ q ↔ p → q equivale a ((¬p) ∨ q) ↔ (p → q).  
+
 # Operadores Lógicos bit-a-bit
