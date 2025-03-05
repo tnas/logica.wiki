@@ -498,3 +498,31 @@ x | y | x AND y | x OR y | x XOR y
 0 | 1 | 0 | 1 | 1 
 1 | 0 | 0 | 1 | 1 
 1 | 1 | 1 | 1 | 0 
+
+***
+
+Aqui está o texto corrigido com os acentos devidamente corrigidos:  
+
+---
+
+- Uma **string de bits** é uma sequência de zero ou mais bits.  
+
+    - O comprimento de uma string é o número de bits nesta string.  
+
+- Exemplos:  
+
+    - 101 é uma string de bits de comprimento 3.  
+
+    - 0100111 é uma string de bits de comprimento 7.  
+
+- Operadores binários podem ser aplicados **bit a bit** em duas strings de bits de mesmo comprimento. O resultado é uma string de mesmo comprimento.  
+
+- Exemplo:
+
+| Operação | String |
+| ------- | ------- |
+|         | 0110 |
+|         | 1101 |
+| AND bit a bit | 0100 |
+| OR bit a bit | 1111 |
+| XOR bit a bit | 1011 |
