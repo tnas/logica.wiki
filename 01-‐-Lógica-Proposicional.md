@@ -1,3 +1,7 @@
+# Pendências
+- Adicionar modus ponens e modus tollens
+- Adicionar tautologia e contradição
+
 # Introdução
 
 - A **lógica** é o ramo da filosofia, matemática e ciência da computação que trata das **inferências válidas**.
