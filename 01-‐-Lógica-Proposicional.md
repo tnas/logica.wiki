@@ -543,3 +543,16 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 
     (f) Responda a esta questão.
  
+2. Considere que *p* e *q* são as proposições: *“Nadar na praia em Copacabana é permitido”* e *“Foram descobertos tubarões perto da praia”*, respectivamente. Expresse cada uma dessas proposições compostas como uma sentença em português.  
+
+    (a) ¬q
+  
+    (b) p ∧ q  
+
+    (c) ¬p ∨ q 
+ 
+    (d) p → ¬q 
+ 
+    (g) p ↔ ¬q 
+ 
+    (h) ¬p ∧ (p ∨ ¬q)
