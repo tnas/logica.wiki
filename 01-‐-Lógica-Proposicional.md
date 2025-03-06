@@ -676,7 +676,7 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
  
     (b) Se há uma prova, então eu venho à aula.  
 
-10. (Rosen 1.1.27) Construa a tabela da verdade para cada uma das proposições compostas abaixo.  
+9. (Rosen 1.1.27) Construa a tabela da verdade para cada uma das proposições compostas abaixo.  
 
     (a) (Rosen 1.1.27, item (c)) (p ∨ ¬q) → q) 
  
@@ -684,8 +684,12 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 
     (c) (Rosen 1.1.29, item (b)) (p ⊕ q) → (p ∧ q)  
 
-11. (Rosen 1.1.38) Dê os valores de cada uma destas expressões.  
+10. (Rosen 1.1.38) Dê os valores de cada uma destas expressões.  
 
     (a) 11000 ∧ (01011 ∨ 11011)
   
     (c) (01010 ⊕ 11011) ⊕ 01000
+
+11. (Rosen, 8th Edition, 1.2.9) Determine se as seguintes especificações de um sistema são consistentes.  
+
+*“O sistema está no estado multiusuário se, e somente se, estiver operando normalmente. Se o sistema estiver operando normalmente, o kernel está funcionando. O kernel não está funcionando ou o sistema está no modo de interrupção. Se o sistema não estiver no estado multiusuário, então está no modo de interrupção. O sistema não está no modo de interrupção.”*
