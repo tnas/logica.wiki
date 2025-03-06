@@ -595,3 +595,51 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
     (e) Para a caminhada ser segura, é necessário, mas não suficiente, que as bagas não estejam maduras ao longo da trilha e que os ursos-cinzentos não sejam vistos na área.
   
     (f) Caminhada não é segura ao longo da trilha sempre que os ursos-cinzentos são vistos na área e as bagas estão maduras ao longo da trilha.
+
+5. (Rosen 1.1.13) Determine se cada uma destas proposições condicionais é verdadeira ou falsa.  
+
+    (a) Se 1 + 1 = 2, então 2 + 2 = 5.
+  
+    (b) Se 1 + 1 = 3, então 2 + 2 = 4. 
+ 
+    (c) Se 1 + 1 = 3, então 2 + 2 = 5. 
+ 
+    (d) Se macacos puderem voar, então 1 + 1 = 3.
+
+6. (Rosen 1.1.17) Reescreva cada sentença em português explicitando o que ela significa caso o “ou” utilizado seja inclusivo (ou seja, uma disjunção) e o que ela significa caso o “ou” utilizado seja exclusivo. Quais dos significados do “ou” você acha que o autor queria usar?  
+
+    (a) Para cursar matemática discreta, você deve ter tido cálculo ou um curso de ciência da computação.
+  
+    (b) Quando você compra um novo carro da Companhia Acme Motor, você pega de volta $2.000 ou um empréstimo de 2%.
+
+7. (Rosen 1.1.19) Escreva cada uma das proposições abaixo na forma *“se p, então q”* em português.  
+
+    (a) Se o vento sopra do nordeste, então neva. 
+ 
+    (d) Se você quer chegar ao topo do monte Roraima, então é necessário andar 8 milhas.
+  
+    (e) Se alguém é famoso mundialmente, então isso é suficiente para ser efetivado como professor.
+  
+    (g) Se você comprou seu aparelho de som há menos de 90 dias, então sua garantia é válida.
+  
+    (h) Se a água estiver muito fria, então Yogananda não nadará.  
+
+8. (Rosen 1.1.23) Determine a oposta/conversa, a contrapositiva e a inversa de cada uma das proposições condicionais.  
+
+    (a) Se nevar hoje, então esquiarei amanhã. 
+ 
+    (b) Se há uma prova, então eu venho à aula.  
+
+10. (Rosen 1.1.27) Construa a tabela da verdade para cada uma das proposições compostas abaixo.  
+
+    (a) (Rosen 1.1.27, item (c)) (p ∨ ¬q) → q) 
+ 
+    (b) (Rosen 1.1.27, item (e)) (p → q) ↔ (¬q → ¬p)  
+
+    (c) (Rosen 1.1.29, item (b)) (p ⊕ q) → (p ∧ q)  
+
+11. (Rosen 1.1.38) Dê os valores de cada uma destas expressões.  
+
+    (a) 11000 ∧ (01011 ∨ 11011)
+  
+    (c) (01010 ⊕ 11011) ⊕ 01000
