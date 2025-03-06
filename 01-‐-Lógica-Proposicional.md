@@ -526,3 +526,20 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 | AND bit a bit | 0100 |
 | OR bit a bit | 1111 |
 | XOR bit a bit | 1011 |
+
+# Lista de Exercícios
+
+1. Quais das sentenças abaixo são proposições? Qual o valor de verdade das que são proposições?
+
+    (a) Curitiba é a capital do Paraná.
+
+    (b) Joinville é a capital de Santa Catarina.
+  
+    (c) 2 + 3 = 5  
+
+    (d) 5 + 7 = 10  
+
+    (e) x + 2 = 11  
+
+    (f) Responda a esta questão.
+ 
