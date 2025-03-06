@@ -576,3 +576,22 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
     (f) Está ou nevando ou abaixo de zero, mas não está nevando se estiver abaixo de zero.  
 
     (g) Para que esteja nevando, é necessário e suficiente que esteja abaixo de zero.
+
+4. Sejam p, q e r as seguintes proposições:
+    - *p: “Ursos-cinzentos são vistos na área.”* 
+    - *q: “Fazer caminhada na trilha é seguro.”*  
+    - *r: “As bagas estão maduras ao longo da trilha.”*  
+
+    Escreva as seguintes proposições utilizando *p*, *q*, *r* e conectivos lógicos.  
+
+    (a) As bagas estão maduras ao longo da trilha, mas os ursos-cinzentos não são vistos na área.
+  
+    (b) Ursos-cinzentos não são vistos na área e fazer caminhada na trilha é seguro, mas as bagas estão maduras ao longo da trilha.
+  
+    (c) Se as bagas estão maduras ao longo da trilha, fazer caminhada é seguro se, e somente se, ursos-cinzentos não forem vistos na área.
+  
+    (d) Não é seguro fazer caminhada na trilha, mas os ursos-cinzentos não são vistos na área e as bagas ao longo da trilha estão maduras. 
+ 
+    (e) Para a caminhada ser segura, é necessário, mas não suficiente, que as bagas não estejam maduras ao longo da trilha e que os ursos-cinzentos não sejam vistos na área.
+  
+    (f) Caminhada não é segura ao longo da trilha sempre que os ursos-cinzentos são vistos na área e as bagas estão maduras ao longo da trilha.
