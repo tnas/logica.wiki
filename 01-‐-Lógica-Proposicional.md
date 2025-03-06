@@ -577,6 +577,8 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 
 ## Quebra-cabeças Lógicos
 
+# Equivalências Lógicas
+
 # Exercícios
 
 1. (Rosen 1.1.1) Quais das sentenças abaixo são proposições? Qual o valor de verdade das que são proposições?
