@@ -529,7 +529,7 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 
 # Lista de Exercícios
 
-1. Quais das sentenças abaixo são proposições? Qual o valor de verdade das que são proposições?
+1. (Rosen 1.1.1) Quais das sentenças abaixo são proposições? Qual o valor de verdade das que são proposições?
 
     (a) Curitiba é a capital do Paraná.
 
@@ -543,7 +543,7 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 
     (f) Responda a esta questão.
  
-2. Considere que *p* e *q* são as proposições: *“Nadar na praia em Copacabana é permitido”* e *“Foram descobertos tubarões perto da praia”*, respectivamente. Expresse cada uma dessas proposições compostas como uma sentença em português.  
+2. (Rosen 1.1.5) Considere que *p* e *q* são as proposições: *“Nadar na praia em Copacabana é permitido”* e *“Foram descobertos tubarões perto da praia”*, respectivamente. Expresse cada uma dessas proposições compostas como uma sentença em português.  
 
     (a) ¬q
   
@@ -557,7 +557,7 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
  
     (h) ¬p ∧ (p ∨ ¬q)
 
-3. Considere que *p* e *q* são as proposições:  
+3. (Rosen 1.1.7) Considere que *p* e *q* são as proposições:  
     - *p: “Está abaixo de zero.”*  
     - *q: “Está nevando.”*  
 
@@ -577,7 +577,7 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 
     (g) Para que esteja nevando, é necessário e suficiente que esteja abaixo de zero.
 
-4. Sejam p, q e r as seguintes proposições:
+4. (Rosen 1.1.11) Sejam p, q e r as seguintes proposições:
     - *p: “Ursos-cinzentos são vistos na área.”* 
     - *q: “Fazer caminhada na trilha é seguro.”*  
     - *r: “As bagas estão maduras ao longo da trilha.”*  
