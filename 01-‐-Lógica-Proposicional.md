@@ -558,11 +558,10 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
     (h) ¬p ∧ (p ∨ ¬q)
 
 3. Considere que *p* e *q* são as proposições:  
+    - *p: “Está abaixo de zero.”*  
+    - *q: “Está nevando.”*  
 
-*p: “Está abaixo de zero.”*  
-*q: “Está nevando.”*  
-
-Escreva estas proposições usando *p*, *q* e conectivos lógicos.  
+    Escreva estas proposições usando *p*, *q* e conectivos lógicos.  
 
     (a) Está abaixo de zero e nevando. 
  
