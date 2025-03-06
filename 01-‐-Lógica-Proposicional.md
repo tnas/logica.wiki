@@ -556,3 +556,24 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
     (g) p ↔ ¬q 
  
     (h) ¬p ∧ (p ∨ ¬q)
+
+3. Considere que *p* e *q* são as proposições:  
+
+*p: “Está abaixo de zero.”*  
+*q: “Está nevando.”*  
+
+Escreva estas proposições usando *p*, *q* e conectivos lógicos.  
+
+    (a) Está abaixo de zero e nevando. 
+ 
+    (b) Está abaixo de zero, mas não está nevando. 
+ 
+    (c) Não está abaixo de zero e não está nevando.
+  
+    (d) Está nevando ou abaixo de zero (ou os dois). 
+ 
+    (e) Se está abaixo de zero, está também nevando. 
+ 
+    (f) Está ou nevando ou abaixo de zero, mas não está nevando se estiver abaixo de zero.  
+
+    (g) Para que esteja nevando, é necessário e suficiente que esteja abaixo de zero.
