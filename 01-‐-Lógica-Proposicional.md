@@ -527,7 +527,53 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 | OR bit a bit | 1111 |
 | XOR bit a bit | 1011 |
 
-# Lista de Exercícios
+# Aplicações
+
+- A lógica tem importantes aplicações na matemática, ciência da computação e diversas outras disciplinas:  
+
+    1. Tradução de sentenças em linguagem natural, frequentemente ambíguas, para uma linguagem precisa.
+  
+    2. Especificação de circuitos lógicos.  
+
+    3. Solução de quebra-cabeças (o que é essencial para inteligência artificial). 
+ 
+    4. Automatização do processo de construção de provas matemáticas.
+
+    5. ...
+
+- Vamos exemplificar algumas destas aplicações práticas da lógica proposicional.
+
+## Tradução de Sentenças em Linguagem Natural
+
+- Sentenças em linguagem natural são frequentemente ambíguas, o que pode causar problemas de comunicação. 
+
+- Traduzir sentenças em linguagem natural para proposições compostas remove a ambiguidade. 
+
+- Uma vez traduzidas para proposições lógicas, essas sentenças podem ser analisadas quanto ao seu valor de verdade.
+
+- **Exemplo:** Seja a sentença em linguagem natural: 
+
+    - *Você não pode andar na montanha-russa se você tiver menos que 1,50 m de altura, a menos que você tenha mais de 16 anos."*
+
+    Podemos traduzi-la para uma proposição composta, usando as seguintes proposições:  
+
+    - *q: Você pode andar na montanha-russa*
+  
+    - *r: Você tem menos que 1,50 m de altura*
+  
+    - *s: Você tem mais de 16 anos*  
+
+    A sentença em linguagem natural pode ser traduzida de várias formas:  
+
+    - r $\rightarrow$ (q $\vee$ s) ou (r $\vee$ s) $\rightarrow$ q  
+
+- **Nota:** Estas não são as únicas maneiras de representar a expressão lógica, mas são maneiras válidas e equivalentes.
+
+## Especificação de Sistemas
+
+## Quebra-cabeças Lógicos
+
+# Exercícios
 
 1. (Rosen 1.1.1) Quais das sentenças abaixo são proposições? Qual o valor de verdade das que são proposições?
 
