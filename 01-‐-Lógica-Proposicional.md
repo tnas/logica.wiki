@@ -1,3 +1,14 @@
+# Equivalências Lógicas
+
+- Um passo importante na resolução de muitos problemas é a substituição de uma afirmação por outra com o mesmo valor de verdade. 
+
+- O conceito de equivalência de proposições lógicas é análogo ao conceito de equivalência algébrica: duas expressões algébricas são equivalentes quando têm o mesmo valor para qualquer atribuição de suas variáveis.  
+
+    - As expressões $(x + 1)^2$ e $(x^2 + 2x + 1)$ são equivalentes porque têm o mesmo valor para toda atribuição real a *x*.
+  
+    - As expressões $x^2$ e $x + 2$ não são equivalentes porque, apesar de terem o mesmo valor para algumas atribuições de *x* ($x = -1$ ou $x = 2$), isso não ocorre sempre (por exemplo, quando $x = 0$).  
+
+- Nesta seção, vamos estudar como determinar se duas proposições compostas têm <ins>sempre</ins> o mesmo valor de verdade.
 
 # Pendências
 - Adicionar modus ponens e modus tollens
