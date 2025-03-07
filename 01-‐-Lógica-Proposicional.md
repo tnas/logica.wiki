@@ -651,6 +651,24 @@ F | F | F | V | V | V
 
 ## Quebra-cabeças Lógicos
 
+- **Quebra-cabeças** (ou *puzzles*) que podem ser resolvidos usando raciocínio lógico são conhecidos como **quebra-cabeças (ou puzzles) lógicos**.  
+
+- **Exemplo:** Considere uma ilha em que há apenas dois tipos de habitantes: 
+ 
+    - <ins>Cavaleiros</ins>, que só falam a verdade.  
+
+    - <ins>Ladrões</ins>, que só falam mentiras.  
+
+    Você encontra duas pessoas, *A* e *B*.  
+
+    A pessoa *A* diz: *"B só diz a verdade."* 
+ 
+    A pessoa *B* diz: *"A e eu somos pessoas de tipos diferentes."*  
+
+    Qual o tipo de *A* e o tipo de *B*?
+
+- **Solução:** Desafio para cada estudante!
+
 # Equivalências Lógicas
 
 # Exercícios
