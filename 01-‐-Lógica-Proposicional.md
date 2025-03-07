@@ -597,7 +597,7 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 
     Quando as especificações não são consistentes, não é possível desenvolver um sistema que satisfaça todos os requisitos.  
 
-- **Exemplo:** Determine se a seguinte especificação de sistema é consistente: 
+- **Exemplo 1:** Determine se a seguinte especificação de sistema é consistente: 
  
     - A mensagem de diagnóstico é armazenada no buffer ou é retransmitida. 
  
@@ -629,6 +629,25 @@ V | F | V | F | F
 F | F | F | V | V 
 
 - Note que a <ins>especificação do sistema é consistente</ins>, e ela é satisfeita quando *b = F* e *r = V* (ou seja, quando a mensagem não é armazenada no buffer e é retransmitida).
+
+***
+
+- **Exemplo 2:** Suponha que adicionemos à especificação do exemplo anterior o seguinte requisito:  
+
+    - *A mensagem de diagnóstico não é retransmitida.*  
+
+    Neste caso, a especificação do sistema continua consistente?  
+
+- **Solução:**  O novo requisito pode ser representado logicamente como *¬r*, e a tabela da verdade atualizada é a seguinte.
+
+b | r | b $\lor$ r | $\neg$ b | b $\rightarrow$ r | ¬r
+:--: | :--: | :--: | :--: | :--: | :--:
+V | V | V | F | V | F
+V | F | V | F | F | V
+F | V | V | V | V | F
+F | F | F | V | V | V
+
+- Note que agora é impossível satisfazer todos os requisitos ao mesmo tempo e, portanto, <ins>a especificação do sistema é inconsistente</ins>.
 
 ## Quebra-cabeças Lógicos
 
