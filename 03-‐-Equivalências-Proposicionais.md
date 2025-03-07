@@ -122,11 +122,11 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
 | :---- | :----: |
 | Leis de identidade | $p \land V \equiv p$ |
 |                    | $p \lor F \equiv p$ |
-| Leis de dominância | $p \land F \equiv F |
-|                    | $p \lor V \equiv V |
-| Leis de idempotência | $p \land p \equiv p |
-|                      | $p \lor p \equiv p |
-| Lei da dupla negação | $\neg(\neg p) \equiv p |
+| Leis de dominância | $p \land F \equiv F$ |
+|                    | $p \lor V \equiv V$ |
+| Leis de idempotência | $p \land p \equiv p$ |
+|                      | $p \lor p \equiv p$ |
+| Lei da dupla negação | $\neg(\neg p) \equiv p$ |
 | Leis da comutatividade | $p \land q \equiv q \land p$ |
 |                        | $p \lor q \equiv q \lor p$ |
 | Leis da associatividade | $(p \land q) \land r \equiv p \land (q \land r)$ |
