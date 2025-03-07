@@ -71,6 +71,11 @@ Logo, $\neg(p \lor q) \equiv \neg p \land \neg q$. $\blacksquare$
 
 A equivalência que demonstramos é uma das **Leis de De Morgan**.
 
+| Leis de De Morgan |
+| :---: |
+| $\neg(p \lor q) \equiv \neg p \land \neg q$ |
+| $\neg(p \land q) \equiv \neg p \lor \neg q$ |
+
 # Pendências
 - Adicionar modus ponens e modus tollens
 - Adicionar tautologia e contradição
