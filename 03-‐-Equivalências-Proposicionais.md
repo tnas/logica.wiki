@@ -217,7 +217,7 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
 
 ***
 
-- **Exemplo:** Mostre que $\neg(p \rightarrow q)$ e $p \land \neg q$ são logicamente equivalentes.
+- **Exemplo 1:** Mostre que $\neg(p \rightarrow q)$ e $p \land \neg q$ são logicamente equivalentes.
 
     **Solução.**
 
@@ -229,6 +229,29 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
 
     $\equiv p \land \neg q$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da dupla negação)
 
-Note que esta equivalência faz sentido intuitivamente: dizer que uma implicação é falsa ( $\neg(p \rightarrow q)$ ), é o mesmo que dizer que sua hipótese é verdadeira, mas sua conclusão é falsa ( $p \land \neg q$ ).
+Note que esta equivalência faz sentido intuitivamente: dizer que uma implicação é falsa ( $\neg(p \rightarrow q)$ ), é o mesmo que dizer que sua hipótese é verdadeira, mas sua conclusão é falsa ( $p \land \neg q$ ). $\blacksquare$
+
+***
+
+- **Exemplo 2:** Mostre que $\neg(p \lor (\neg p \land q))$ e $\neg p \land \neg q$ são logicamente equivalentes.
+
+    **Solução.**
+
+- $\neg(p \lor (\neg p \land q))$ 
+
+    $\equiv \neg p \land \neg(\neg p \land q)$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pelas Leis de De Morgan)
+
+    $\equiv \neg p \land (\neg(\neg p) \lor \neg q)$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pelas Leis de De Morgan)
+
+    $\equiv \neg p \land (p \lor \neg q)$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da dupla negação)
+
+    $\equiv (\neg p \land p) \lor (\neg p \land \neg q)$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da distributividade)
+
+    $\equiv F \lor (\neg p \land \neg q)$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (porque $\neg p \land p \equiv F$)
+
+    $\equiv (\neg p \land \neg q) \lor F$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da comutatividade)
+
+    $\equiv \neg p \land \neg q$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da identidade) $\blacksquare$
+
 
 
