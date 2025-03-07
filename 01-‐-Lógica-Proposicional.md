@@ -10,6 +10,25 @@
 
 - Nesta seção, vamos estudar como determinar se duas proposições compostas têm <ins>sempre</ins> o mesmo valor de verdade.
 
+***
+
+- Primeiro, vamos categorizar os tipos de expressões compostas:  
+
+    - Uma **tautologia** é uma expressão <ins>sempre verdadeira</ins>, independentemente do valor de verdade das variáveis que nela aparecem. 
+ 
+    - Uma **contradição** é uma expressão <ins>sempre falsa</ins>, independentemente do valor de verdade das variáveis que nela aparecem. 
+ 
+    - Uma **contingência** é uma expressão que não é nem uma tautologia, nem uma contradição.  
+
+- **Exemplo:** A tabela da verdade abaixo mostra que (*p* $\land \neg$*p*) é uma contradição, enquanto a expressão (*p* $\lor \neg$*p*) é uma tautologia.
+
+| *p* | $\neg$*p* | *p* $\land \neg$*p* | *p* $\lor \neg$*p*
+| :--- | :--- | :--- | :--- |
+| V | F | F | V |
+| F | V | F | V |
+
+
+
 # Pendências
 - Adicionar modus ponens e modus tollens
 - Adicionar tautologia e contradição
