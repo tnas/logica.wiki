@@ -98,6 +98,24 @@ $p \lor (q \land r) \equiv (p \lor q) \land (p \lor r). \blacksquare$
 
 A equivalência que demonstramos é a **lei da distributividade da disjunção sobre a conjunção**.
 
+***
+
+- **Exemplo 4:** Em um exemplo anterior, traduzimos a seguinte sentença em linguagem natural:  
+
+    *Você não pode andar na montanha-russa se você tiver menos que 1,50m de altura, a menos que você tenha mais de 16 anos.*  
+
+    de duas formas distintas:  
+    - $r \rightarrow (q \rightarrow s)$ ou $(r \land \neg s) \rightarrow \neg q$
+
+    onde
+    - *q: Você pode andar na montanha-russa* 
+    - *r: Você tem menos que 1,50m de altura*  
+    - *s: Você tem mais de 16 anos* 
+
+    Mostre que as duas expressões proposicionais dadas como resposta acima são, de fato, equivalentes logicamente.
+
+    **Solução.** Exercício para aluno.
+
 # Pendências
 - Adicionar modus ponens e modus tollens
 - Adicionar tautologia e contradição
