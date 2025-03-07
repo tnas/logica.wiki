@@ -171,9 +171,9 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
 
     **Solução.**  Esta proposição pode ser escrita como $p \vee q$, onde:  
 
-        - *p: Danilo vai assistir a Star Wars*  
+    - *p: Danilo vai assistir a Star Wars*  
 
-        - *q: Danilo vai assistir a O Senhor dos Anéis*  
+    - *q: Danilo vai assistir a O Senhor dos Anéis*  
 
     Pela lei de De Morgan, a negação é:  $\neg (p \vee q) \equiv \neg p \wedge \neg q$, o que se traduz em:
   
