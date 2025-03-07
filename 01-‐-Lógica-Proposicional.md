@@ -27,7 +27,29 @@
 | V | F | F | V |
 | F | V | F | V |
 
+***
 
+- Duas proposicoes compostas *p* e *q* sao **logicamente equivalentes** se *p* $\iff$ *q* e uma tautologia. 
+
+    - A notacao *p* $\equiv$ *q* denota que *p* e *q* sao logicamente equivalentes. 
+
+- Uma maneira de determinar se *p* $\equiv$ *q* é usando tabelas da verdade. 
+
+- **Exemplo:** Mostre que *p* $\implies$ *q* e $\neg$*p* $\lor$ *q* são logicamente equivalentes. 
+
+    - **Solucão.** Tabela da verdade para *p* $\implies$ *q* e $\neg$*p* $\lor$ *q*:
+
+| *p* | *q* | $\neg$*p* | $\neg$*p* $\lor$ *q* | *p* $\implies$ *q*
+| :--- | :--- | :--- | :--- | :--- |
+| V | V | F | V | V 
+| V | F | F | F | F
+| F | V | V | V | V
+| F | F | V | V | V
+
+Como a coluna correspondente a *p* $\implies$ *q* e a coluna correspondente a $\neg$*p* $\lor$ *q* possuem sempre o mesmo valor de verdade, 
+(*p* $\implies$ *q*) $\iff$ ($\neg$*p* $\lor$ *q*) é uma tautologia.
+
+Logo, (*p* $\implies$ *q*) $\equiv$ ($\neg$*p* $\lor$ *q*). $\blacksquare$
 
 # Pendências
 - Adicionar modus ponens e modus tollens
