@@ -76,6 +76,28 @@ A equivalência que demonstramos é uma das **Leis de De Morgan**.
 | $\neg(p \lor q) \equiv \neg p \land \neg q$ |
 | $\neg(p \land q) \equiv \neg p \lor \neg q$ |
 
+***
+
+- **Exemplo 3:** Mostre que $p \lor (q \land r)$ e $(p \lor q) \land (p \lor r)$ são logicamente equivalentes.
+
+    - **Solução.** Tabela da verdade para $p \lor (q \land r)$ e $(p \lor q) \land (p \lor r)$:
+
+| $p$ | $q$ | $r$ | $q \land r$ | $p \lor (q \land r)$ | $p \lor q$ | $p \lor r$ | $(p \lor q) \land (p \lor r)$ |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| V | V | V | V | **V** | V | V | **V** |
+| V | V | V | F | **V** | V | V | **V** | 
+| V | F | V | F | **V** | V | V | **V** |
+| V | F | F | F | **V** | V | V | **V** |
+| F | V | V | V | **V** | V | V | **V** |
+| F | V | F | F | **F** | V | F | **F** |
+| F | F | V | F | **F** | F | V | **F** |
+| F | F | F | F | **F** | F | F | **F** |
+
+Como as colunas correspondentes a $p \lor (q \land r)$ e $(p \lor q) \land (p \lor r)$ possuem sempre o mesmo valor de verdade,
+$p \lor (q \land r) \equiv (p \lor q) \land (p \lor r). \blacksquare$ 
+
+A equivalência que demonstramos é a **lei da distributividade da disjunção sobre a conjunção**.
+
 # Pendências
 - Adicionar modus ponens e modus tollens
 - Adicionar tautologia e contradição
