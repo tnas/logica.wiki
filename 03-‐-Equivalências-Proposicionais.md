@@ -155,6 +155,26 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
 | $(p \rightarrow q) \lor (p \rightarrow r) \equiv p \rightarrow (q \lor r)$ | |
 | $(p \rightarrow r) \lor (q \rightarrow r) \equiv (p \land q) \rightarrow r$ | | 
 
+# Uso das Leis de De Morgan
 
+- As duas equivalências lógicas conhecidas como **Leis de De Morgan** são particularmente importantes.  
 
+- A lei 
 
+    $\neg(p \vee q) \equiv \neg p \wedge \neg q$ 
+
+    diz que a negação da disjunção é a conjunção das negações.  
+
+- **Exemplo:** Use as Leis de De Morgan para negar a proposição:  
+
+    - *"Srinivasa vai assistir a Star Wars ou vai assistir a O Senhor dos Anéis."*  
+
+    **Solução.**  Esta proposição pode ser escrita como $p \vee q$, onde:  
+
+        - *p: Danilo vai assistir a Star Wars*  
+
+        - *q: Danilo vai assistir a O Senhor dos Anéis*  
+
+    Pela lei de De Morgan, a negação é:  $\neg (p \vee q) \equiv \neg p \wedge \neg q$, o que se traduz em:
+  
+    *"Srinivasa não vai assistir a Star Wars e nem vai assistir a O Senhor dos Anéis."* $\blacksquare$
