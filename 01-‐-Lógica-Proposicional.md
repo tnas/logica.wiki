@@ -613,11 +613,11 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 
     Assim, a especificação do sistema pode ser reescrita como: 
  
-    - *b $\lor$ r*
+    - *b* $\lor$ *r*
 
-    - *$\neg$ b*
+    - $\neg$ *b*
 
-    - *b $\rightarrow$ r*  
+    - *b* $\rightarrow$ *r*  
 
     Podemos verificar se a especificação é consistente com uma tabela da verdade que mostra se é possível satisfazer todos os três requisitos ao mesmo tempo.
 
@@ -628,7 +628,7 @@ V | F | V | F | F
 **F** | **V** | **V** | **V** | **V** 
 F | F | F | V | V 
 
-    Note que a <ins>especificação do sistema é consistente</ins>, e ela é satisfeita quando *b = F* e *r = V* (ou seja, quando a mensagem não é armazenada no buffer e é retransmitida).
+- Note que a <ins>especificação do sistema é consistente</ins>, e ela é satisfeita quando *b = F* e *r = V* (ou seja, quando a mensagem não é armazenada no buffer e é retransmitida).
 
 ## Quebra-cabeças Lógicos
 
