@@ -282,3 +282,39 @@ Note que esta equivalência faz sentido intuitivamente: dizer que uma implicaç�
 - Note que uma expressão composta é satisfazível quando ela é uma **tautologia** ou uma **contingência** (mas não uma **contradição**). 
 
     Além disso, uma expressão é **insatisfazível** quando ela é uma contradição.
+
+***
+
+- Uma **atribuição** de valores de verdade às variáveis de uma expressão composta que torna a mesma verdadeira é chamada de **solução** do problema de satisfatibilidade em questão.  
+
+- Para mostrar que uma expressão é **satisfazível**, basta encontrar uma solução. 
+
+    Já para mostrar que uma expressão é **insatisfazível**, temos que demonstrar que **nenhuma** atribuição de valores de verdade às suas variáveis é uma solução.  
+
+    Podemos fazer isso usando **tabelas da verdade**, mas esse método pode ser trabalhoso...
+
+***
+
+- **Exemplo:** Determine se cada uma das expressões abaixo é satisfazível.  
+
+1. $(p \vee q) \wedge (q \vee r) \wedge (r \vee p)$
+  
+2. $(p \vee q \vee r) \wedge (\neg p \vee q \vee r)$
+ 
+3. $(p \vee q) \wedge (q \vee r) \wedge (\neg p \vee \neg r)$
+
+- **Solução.**  
+
+1. $(p \vee q) \wedge (q \vee r) \wedge (r \vee p)$ é <ins>satisfazível</ins>
+    A atribuição $p = V, q = V, r = V$ é uma solução que torna a expressão verdadeira.  
+
+2. $(p \vee q \vee r) \wedge (\neg p \vee q \vee r)$ é <ins>satisfazível</ins>:  
+    A atribuição $p = T, q = F, r = F$ é uma solução que torna a expressão verdadeira.  
+
+3. $(p \vee q) \wedge (q \vee r) \wedge (\neg p \vee \neg r)$ é <ins>insatisfazível</ins>:  
+    Uma tabela da verdade mostra que nenhuma atribuição de valores para $p$, $q$ e $r$ torna a expressão verdadeira.  
+
+    Uma alternativa à construção da tabela da verdade é notar que a expressão não tem solução porque:  
+    - Ela exige que $p$ e $q$ tenham o mesmo valor de verdade ($p \leftrightarrow q$).  
+    - Ela também exige que $q$ e $r$ tenham o mesmo valor de verdade ($q \leftrightarrow r$).  
+    - Porém, a expressão impõe que $p$ e $r$ tenham valores diferentes ($p \oplus r$), o que é impossível de acontecer ao mesmo tempo.
