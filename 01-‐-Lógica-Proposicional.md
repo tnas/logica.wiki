@@ -1,3 +1,4 @@
+
 # Pendências
 - Adicionar modus ponens e modus tollens
 - Adicionar tautologia e contradição
@@ -653,6 +654,7 @@ F | F | F | V | V | V
 
 - **Quebra-cabeças** (ou *puzzles*) que podem ser resolvidos usando raciocínio lógico são conhecidos como **quebra-cabeças (ou puzzles) lógicos**.  
 
+
 - **Exemplo:** Considere uma ilha em que há apenas dois tipos de habitantes: 
  
     - <ins>Cavaleiros</ins>, que só falam a verdade.  
@@ -668,6 +670,32 @@ F | F | F | V | V | V
     Qual o tipo de *A* e o tipo de *B*?
 
 - **Solução:** Desafio para cada estudante!
+
+<!--
+Sejam *p* e *q* as proposições 
+- *p: "A é um cavaleiro"* 
+- *q: "B é um cavaleiro"*. 
+
+Então, $\neg$*p* e $\neg$*q* são as afirmações de que dizem ser *A* e *B* bandidos, respectivamente.
+
+Primeiro, vamos considerar a possibilidade de *A* ser cavaleiro, ou seja, a proposição *p* é verdadeira.
+
+*p* é verdade | $\neg$*p* é verdade
+| :--- | :--- | 
+| &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ *A* é um cavaleiro  | &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ *A* é um ladrão
+| &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ *A* só fala a verdade  | &nbsp;&nbsp;&nbsp;&nbsp; $\implies$  *A* só fala mentira 
+| &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ É verdade o que *A* diz  | &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ É mentira que "*B* só diz a verdade"
+| &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ "*B* só diz a verdade"  | &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ *B* fala mentira
+| &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ *B* é um cavaleiro  | &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ *B* é um ladrão
+| &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ *B* só diz a verdade  | &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ É mentira que "*A* e eu (*B*) somos de tipos diferentes"
+| &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ É verdade o que *B* (cavaleiro) diz  | &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ *A* e *B* são do mesmo tipo
+| &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ "*A* e eu somos pessoas de tipos diferentes"  | &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ *A* e *B* são ladrões
+| &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ *A* é um ladrão  |  &nbsp;&nbsp;&nbsp;&nbsp; $\implies$ VERDADE!
+| &nbsp;&nbsp;&nbsp;&nbsp; $\Rightarrow\\Leftarrow$ ABSURDO!  | 
+| Logo, *p* é **falso**.  | Logo, $\neg$*p* é **verdade**
+
+- **Conclusão:** *A* e *B* são ambos ladrões.
+-->
 
 # Equivalências Lógicas
 
