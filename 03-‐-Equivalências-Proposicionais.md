@@ -201,5 +201,5 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
   
     *"Paramahansa não tem um celular ou ele não tem um computador."* $\blacksquare$
 
-# Construção de Novas Equivalências
+# Construíndo Novas Equivalências
 
