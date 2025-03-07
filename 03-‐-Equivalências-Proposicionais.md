@@ -318,3 +318,29 @@ Note que esta equivalência faz sentido intuitivamente: dizer que uma implicaç�
     - Ela exige que $p$ e $q$ tenham o mesmo valor de verdade ($p \leftrightarrow q$).  
     - Ela também exige que $q$ e $r$ tenham o mesmo valor de verdade ($q \leftrightarrow r$).  
     - Porém, a expressão impõe que $p$ e $r$ tenham valores diferentes ($p \oplus r$), o que é impossível de acontecer ao mesmo tempo.
+
+# Resolvedores SAT
+
+- Alguns problemas matemáticos podem ser modelados como um problema de satisfatibilidade, em que precisamos determinar se (e, em caso positivo, de quantas formas) uma expressão proposicional pode ser satisfeita.  
+
+- Uma tabela da verdade pode ser usada para determinar se uma proposição composta é satisfazível ou, equivalentemente, se a sua negação não é uma tautologia.   
+
+- Isso funciona bem quando a proposição composta tem um pequeno número de variáveis, mas se torna impraticável quando o número de variáveis cresce. 
+
+    Por exemplo, se uma proposição composta tem 20 variáveis, a tabela da verdade teria $2^{20}$ = 1.048.576 linhas!  
+
+    Ninguém faria isso à mão — é preciso um computador!
+
+***
+
+- Em várias aplicações práticas, o número de variáveis é muito maior que 20, podendo chegar a centenas, milhares ou milhões de variáveis!  
+
+    - **Pergunta:** Quando existem 1000 variáveis, verificar cada uma das $2^{1000}$ linhas da tabela da verdade demoraria quanto tempo em nossos computadores mais rápidos?  
+
+    **Resposta:** Trilhões de anos! (Muito mais tempo do que a idade do universo!)
+
+- Não se conhece nenhum procedimento (algoritmo ou programa de computador) capaz de determinar, em tempo razoável, se uma proposição composta com tantas variáveis é satisfazível. 
+
+    (Vocês vão revisitar essa questão no curso, no famoso problema **P vs. NP**.)  
+
+- No entanto, houve progresso no desenvolvimento de métodos para resolver problemas de satisfatibilidade que surgem em aplicações práticas, como Sudoku (que também pode ser resolvido usando satisfatibilidade!).
