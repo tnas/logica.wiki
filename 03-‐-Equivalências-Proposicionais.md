@@ -113,3 +113,35 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
     Mostre que as duas expressões proposicionais dadas como resposta acima são, de fato, equivalentes logicamente.
 
     **Solução.** Exercício para aluno.
+
+# Equivalências Lógicas
+
+- Algumas equivalências lógicas importantes:
+
+| Nome | Equivalência |
+| :---- | :----: |
+| Leis de identidade | $p \land V \equiv p$ |
+|                    | $p \lor F \equiv p$ |
+| Leis de dominância | $p \land F \equiv F |
+|                    | $p \lor V \equiv V |
+| Leis de idempotência | $p \land p \equiv p |
+|                      | $p \lor p \equiv p |
+| Lei da dupla negação | $\neg(\neg p) \equiv p |
+| Leis da comutatividade | $p \land q \equiv q \land p$ |
+|                        | $p \lor q \equiv q \lor p$ |
+| Leis da associatividade | $(p \land q) \land r \equiv p \land (q \land r)$ |
+|                         | $(p \lor q) \lor r \equiv p \lor (q \lor r)$ |
+| Leis da distributividade | $p \land (q \lor r) \equiv (p \land q) \lor (p \land r)$ |
+|                        | $p \lor (q \land r) \equiv (p \lor q) \land (p \lor r)$ |
+| Leis de De Morgan | $\neg(p \land q) \equiv \neg p \lor \neg q$ |
+|                   | $\neg(p \lor q) \equiv \neg p \land \neg q$ |
+| Leis de absorção | $p \lor (p \land q) \equiv p$ |
+|                  | $p \land (p \lor q) \equiv p$ |
+| Leis da negação | $p \land \neg p \equiv F$ |
+|                 | $p \lor \neg p \equiv V$ |
+
+
+
+
+
+
