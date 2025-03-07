@@ -253,5 +253,21 @@ Note que esta equivalência faz sentido intuitivamente: dizer que uma implicaç�
 
     $\equiv \neg p \land \neg q$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da identidade) $\blacksquare$
 
+***
 
+- **Exemplo 3:** Mostre que $(p \land q) \rightarrow (p \lor q)$ é uma tautologia.
+
+    **Solução.**
+
+- $(p \land q) \rightarrow (p \lor q)$ 
+
+    $\equiv \neg(p \land q) \lor (p \lor q)$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (equivalência de condicionais)
+
+    $\equiv (\neg p \lor \neg q) \lor (p \lor q)$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pelas Leis de De Morgan)
+
+    $\equiv (\neg p \lor p) \lor (\neg q \lor q)$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (comutatividade e associatividade)
+
+    $\equiv V \lor V$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da negação)
+
+    $\equiv V$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da dominância) $\blacksquare$
 
