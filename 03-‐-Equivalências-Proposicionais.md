@@ -271,3 +271,14 @@ Note que esta equivalência faz sentido intuitivamente: dizer que uma implicaç�
 
     $\equiv V$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da dominância) $\blacksquare$
 
+# Satisfabilidade
+
+- Uma expressão composta é **satisfazível** quando existe uma atribuição de valores de verdade às suas variáveis que torna a expressão verdadeira. 
+
+    Se tal atribuição de valores não existe, a expressão é **não-satisfazível** ou **insatisfazível**.  
+
+    O problema de determinar se uma expressão é satisfazível é chamado de **problema de satisfatibilidade (SAT)**.  
+
+- Note que uma expressão composta é satisfazível quando ela é uma **tautologia** ou uma **contingência** (mas não uma **contradição**). 
+
+    Além disso, uma expressão é **insatisfazível** quando ela é uma contradição.
