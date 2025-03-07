@@ -136,3 +136,10 @@
 3. (Rosen 1.2.31) Mostre que $(p \rightarrow q) \rightarrow r$ e $p \rightarrow (q \rightarrow r)$ não são logicamente equivalentes.  
 
 4. (Rosen 1.2.29) Mostre que $(p \rightarrow q) \wedge (q \rightarrow r) \rightarrow (p \rightarrow r)$ é uma tautologia. (**Obs:** Considere usar o método de manipulação de conectivos lógicos e o método de tabela da verdade. Qual foi o mais fácil neste caso?)
+
+5. (Rosen 1.2.60) Quais das proposições compostas abaixo são satisfazíveis?  
+
+    (a) $(p \vee q \vee \neg r) \wedge (p \vee \neg q \vee \neg s) \wedge (p \vee \neg r \vee \neg s) \wedge (\neg p \vee \neg q \vee \neg s) \wedge (p \vee q \vee \neg s)$ 
+
+    (b) $(\neg p \vee \neg q \vee r) \wedge (\neg p \vee q \vee \neg s) \wedge (p \vee \neg q \vee \neg s) \wedge (\neg p \vee \neg r \vee \neg s) \wedge (p \vee q \vee \neg r) \wedge (p \vee \neg r \vee \neg s)$
+
