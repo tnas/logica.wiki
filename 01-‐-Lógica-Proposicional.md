@@ -35,7 +35,7 @@
 
 - Uma maneira de determinar se *p* $\equiv$ *q* é usando tabelas da verdade. 
 
-- **Exemplo:** Mostre que *p* $\implies$ *q* e $\neg$*p* $\lor$ *q* são logicamente equivalentes. 
+- **Exemplo 1:** Mostre que *p* $\implies$ *q* e $\neg$*p* $\lor$ *q* são logicamente equivalentes. 
 
     - **Solucão.** Tabela da verdade para *p* $\implies$ *q* e $\neg$*p* $\lor$ *q*:
 
@@ -50,6 +50,26 @@ Como a coluna correspondente a *p* $\implies$ *q* e a coluna correspondente a $\
 (*p* $\implies$ *q*) $\iff$ ($\neg$*p* $\lor$ *q*) é uma tautologia.
 
 Logo, (*p* $\implies$ *q*) $\equiv$ ($\neg$*p* $\lor$ *q*). $\blacksquare$
+
+***
+
+- **Exemplo 2:** Mostre que $\neg (p \lor q)$ e $\neg p \land \neg q$ são logicamente equivalentes.  
+
+    **Solução:** Tabela da verdade para $\neg (p \lor q)$ e $\neg p \land \neg q$:
+  
+| $p$ | $q$ | $p \lor q$ | $\neg(p \lor q)$ | $\neg p$ | $\neg q$ | $\neg p \land \neg q$
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| V | V | V | **F** | F | F | **F** 
+| V | F | V | **F** | F | V | **F**
+| F | V | V | **F** | V | F | **F**
+| F | F | F | **V** | V | V | **V**
+
+Uma vez que a coluna correspondente a $\neg(p \lor q)$ e a coluna correspondente a $\neg p \land \neg q$ possuem sempre o mesmo valor de verdade, 
+$\neg(p \lor q) \iff \neg p \land \neg q$ é uma tautologia.
+
+Logo, $\neg(p \lor q) \equiv \neg p \land \neg q$. $\blacksquare$
+
+A equivalência que demonstramos é uma das **Leis de De Morgan**.
 
 # Pendências
 - Adicionar modus ponens e modus tollens
