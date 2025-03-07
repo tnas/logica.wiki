@@ -203,3 +203,32 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
 
 # Construíndo Novas Equivalências
 
+- Como vimos, tabelas da verdade podem ser utilizadas para verificar equivalências lógicas. 
+
+- No geral, para expressões envolvendo $n$ variáveis lógicas, são necessárias $2^n$ linhas na tabela. 
+
+    Para valores grandes de $n$, pode ser inconveniente construir a tabela da verdade. Por exemplo:  
+
+    - Quando $n = 3$, temos $2^n = 8$ linhas.  
+
+    - Quando $n = 10$, temos $2^n = 1024$ linhas.  
+
+- Uma alternativa é utilizar equivalências lógicas já conhecidas para derivar novas equivalências lógicas diretamente.
+
+***
+
+- **Exemplo:** Mostre que $\neg(p \rightarrow q)$ e $p \land \neg q$ são logicamente equivalentes.
+
+    **Solução.**
+
+- $\neg(p \rightarrow q)$ 
+
+    $\equiv \neg(\neg p \lor q)$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela tabela de equivalências condicionais)
+
+    $\equiv \neg(\neg p) \land \neg q$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pelas Leis de De Morgan)
+
+    $\equiv p \land \neg q$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da dupla negação)
+
+Note que esta equivalência faz sentido intuitivamente: dizer que uma implicação é falsa ($\neg(p \rightarrow q)$) é o mesmo que dizer que sua hipótese é verdadeira, mas sua conclusão é falsa ($p \land \neg q$).
+
+
