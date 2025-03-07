@@ -1,4 +1,4 @@
-- O que é Lógica?
+# O que é Lógica?
 
 Algumas definições (mais ou menos) formais incluem:
 - "A lógica (do grego antigo $\lambda o \gamma \iota \kappa \eta$) é o método de **raciocínio** conduzido ou avaliado de acordo com **princípios estritos** de **validade**."
