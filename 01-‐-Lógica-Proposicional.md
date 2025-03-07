@@ -575,6 +575,61 @@ Aqui está o texto corrigido com os acentos devidamente corrigidos:
 
 ## Especificação de Sistemas
 
+- Traduzir sentenças de linguagem natural para linguagem lógica é parte essencial da especificação de sistemas de hardware e software.  
+
+- **Exemplo:** Expresse a especificação abaixo como uma proposição composta:  
+
+    - *A resposta automática não pode ser enviada quando o sistema de arquivos está cheio.*  
+
+- **Solução:** Podemos traduzir a especificação para uma proposição composta, usando as seguintes proposições:  
+
+    - *r: A resposta automática pode ser enviada.*
+  
+    - *c: O sistema de arquivos está cheio.*  
+
+    A especificação é, então, traduzida para:  
+
+    - *c* $\rightarrow \neg$ *r*  
+
+***
+
+- Especificações de sistemas devem ser **consistente**s, isto é, não devem conter requisitos conflitantes que poderiam ser usados para derivar uma contradição. 
+
+    Quando as especificações não são consistentes, não é possível desenvolver um sistema que satisfaça todos os requisitos.  
+
+- **Exemplo:** Determine se a seguinte especificação de sistema é consistente: 
+ 
+    - A mensagem de diagnóstico é armazenada no buffer ou é retransmitida. 
+ 
+    - A mensagem de diagnóstico não está armazenada no buffer.
+  
+    - Se a mensagem de diagnóstico estiver armazenada no buffer, ela será retransmitida.  
+
+- **Solução:** Para determinar se essas especificações são consistentes, primeiro vamos representá-las como expressões lógicas:
+  
+    - *b: A mensagem de diagnóstico é armazenada no buffer.*
+  
+    - *r: A mensagem de diagnóstico é retransmitida.*
+
+    Assim, a especificação do sistema pode ser reescrita como: 
+ 
+    - *b $\lor$ r*
+
+    - *$\neg$ b*
+
+    - *b $\rightarrow$ r*  
+
+    Podemos verificar se a especificação é consistente com uma tabela da verdade que mostra se é possível satisfazer todos os três requisitos ao mesmo tempo.
+
+b | r | b $\lor$ r | $\neg$ b | b $\rightarrow$ r  
+:--: | :--: | :--: | :--: | :--: 
+V | V | V | F | V 
+V | F | V | F | F 
+**F** | **V** | **V** | **V** | **V** 
+F | F | F | V | V 
+
+    Note que a <ins>especificação do sistema é consistente</ins>, e ela é satisfeita quando *b = F* e *r = V* (ou seja, quando a mensagem não é armazenada no buffer e é retransmitida).
+
 ## Quebra-cabeças Lógicos
 
 # Equivalências Lógicas
