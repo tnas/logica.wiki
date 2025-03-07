@@ -127,6 +127,7 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
 | Leis de idempotência | $p \land p \equiv p$ |
 |                      | $p \lor p \equiv p$ |
 | Lei da dupla negação | $\neg(\neg p) \equiv p$ |
+| | |
 | Leis da comutatividade | $p \land q \equiv q \land p$ |
 |                        | $p \lor q \equiv q \lor p$ |
 | Leis da associatividade | $(p \land q) \land r \equiv p \land (q \land r)$ |
