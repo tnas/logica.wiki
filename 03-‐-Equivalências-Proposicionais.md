@@ -141,7 +141,19 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
 | Leis da negação | $p \land \neg p \equiv F$ |
 |                 | $p \lor \neg p \equiv V$ |
 
+# Equivalências Condicionais
 
+| Equivalências Condicionais | Equivalências Bicondicionais |
+| :---- | :---- |
+| $p \rightarrow q \equiv \neg p \lor q$ | $p \leftrightarrow q \equiv (p \rightarrow q) \land (q \rightarrow p)$ |
+| $p \rightarrow q \equiv \neg q \rightarrow \neg p$ | $p \leftrightarrow q \equiv \neg p \leftrightarrow \neg q$ |
+| $p \lor q \equiv \neg p \rightarrow q$ | $p \leftrightarrow q \equiv (p \land q) \lor (\neg p \land \neg q)$ |
+| $p \land q \equiv \neg(p \rightarrow \neg q)$ | $\neg(p \leftrightarrow q) \equiv p \leftrightarrow \neg q$ |
+| $\neg(p \rightarrow q) \equiv p \land \neg q$ | | 
+| $(p \rightarrow q) \land (p \rightarrow r) \equiv p \rightarrow (q \land r)$ | |
+| $(p \rightarrow r) \land (q \rightarrow r) \equiv (p \lor q) \rightarrow r$ | |
+| $(p \rightarrow q) \lor (p \rightarrow r) \equiv p \rightarrow (q \lor r)$ | |
+| $(p \rightarrow r) \lor (q \rightarrow r) \equiv (p \land q) \rightarrow r$ | | 
 
 
 
