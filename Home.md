@@ -24,3 +24,6 @@ Nas definições acima, alguns termos merecem destaque:
 
 Basicamente, é isso que vamos fazer neste curso: aprender a raciocinar corretamente, com especial atenção à computação!
 
+# Fatos Históricos
+
+[[images/fatos-historicos.png]]
