@@ -178,3 +178,25 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
     Pela lei de De Morgan, a negação é:  $\neg (p \vee q) \equiv \neg p \wedge \neg q$, o que se traduz em:
   
     *"Srinivasa não vai assistir a Star Wars e nem vai assistir a O Senhor dos Anéis."* $\blacksquare$
+
+***
+
+- A lei 
+
+    $\neg(p \land q) \equiv \neg p \lor \neg q$ 
+
+    diz que a negação da conjunção é a disjunção das negações. 
+
+- **Exemplo:** Use as Leis de De Morgan para negar a proposição:  
+
+    - *"Paramahansa tem um celular e um computador."*  
+
+    **Solução.**  Esta proposição pode ser escrita como $p \land q$, onde:  
+
+    - *p: Paramahansa tem um celular*  
+
+    - *q: Paramahansa tem um computador*  
+
+    Pela lei de De Morgan, a negação é:  $\neg (p \land q) \equiv \neg p \lor \neg q$, o que se traduz em:
+  
+    *"Paramahansa não tem um celular ou ele não tem um computador."* $\blacksquare$
