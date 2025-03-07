@@ -229,6 +229,6 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
 
     $\equiv p \land \neg q$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (pela lei da dupla negação)
 
-Note que esta equivalência faz sentido intuitivamente: dizer que uma implicação é falsa - $\neg(p \rightarrow q)$ - é o mesmo que dizer que sua hipótese é verdadeira, mas sua conclusão é falsa - $p \land \neg q$.
+Note que esta equivalência faz sentido intuitivamente: dizer que uma implicação é falsa ( $\neg(p \rightarrow q)$ ), é o mesmo que dizer que sua hipótese é verdadeira, mas sua conclusão é falsa ( $p \land \neg q$ ).
 
 
