@@ -337,7 +337,7 @@ Note que esta equivalência faz sentido intuitivamente: dizer que uma implicaç�
 
     - **Pergunta:** Quando existem 1000 variáveis, verificar cada uma das $2^{1000}$ linhas da tabela da verdade demoraria quanto tempo em nossos computadores mais rápidos?  
 
-    **Resposta:** Trilhões de anos! (Muito mais tempo do que a idade do universo!)
+    - **Resposta:** Trilhões de anos! (Muito mais tempo do que a idade do universo!)
 
 - Não se conhece nenhum procedimento (algoritmo ou programa de computador) capaz de determinar, em tempo razoável, se uma proposição composta com tantas variáveis é satisfazível. 
 
