@@ -1,1 +1,115 @@
-...
+- Um passo importante na resolução de muitos problemas é a substituição de uma afirmação por outra com o mesmo valor de verdade. 
+
+- O conceito de equivalência de proposições lógicas é análogo ao conceito de equivalência algébrica: duas expressões algébricas são equivalentes quando têm o mesmo valor para qualquer atribuição de suas variáveis.  
+
+    - As expressões $(x + 1)^2$ e $(x^2 + 2x + 1)$ são equivalentes porque têm o mesmo valor para toda atribuição real a *x*.
+  
+    - As expressões $x^2$ e $x + 2$ não são equivalentes porque, apesar de terem o mesmo valor para algumas atribuições de *x* ($x = -1$ ou $x = 2$), isso não ocorre sempre (por exemplo, quando $x = 0$).  
+
+- Nesta seção, vamos estudar como determinar se duas proposições compostas têm <ins>sempre</ins> o mesmo valor de verdade.
+
+***
+
+- Primeiro, vamos categorizar os tipos de expressões compostas:  
+
+    - Uma **tautologia** é uma expressão <ins>sempre verdadeira</ins>, independentemente do valor de verdade das variáveis que nela aparecem. 
+ 
+    - Uma **contradição** é uma expressão <ins>sempre falsa</ins>, independentemente do valor de verdade das variáveis que nela aparecem. 
+ 
+    - Uma **contingência** é uma expressão que não é nem uma tautologia, nem uma contradição.  
+
+- **Exemplo:** A tabela da verdade abaixo mostra que (*p* $\land \neg$*p*) é uma contradição, enquanto a expressão (*p* $\lor \neg$*p*) é uma tautologia.
+
+| *p* | $\neg$*p* | *p* $\land \neg$*p* | *p* $\lor \neg$*p*
+| :--- | :--- | :--- | :--- |
+| V | F | F | V |
+| F | V | F | V |
+
+***
+
+- Duas proposicoes compostas *p* e *q* sao **logicamente equivalentes** se *p* $\iff$ *q* e uma tautologia. 
+
+    - A notacao *p* $\equiv$ *q* denota que *p* e *q* sao logicamente equivalentes. 
+
+- Uma maneira de determinar se *p* $\equiv$ *q* é usando tabelas da verdade. 
+
+- **Exemplo 1:** Mostre que *p* $\implies$ *q* e $\neg$*p* $\lor$ *q* são logicamente equivalentes. 
+
+    - **Solucão.** Tabela da verdade para *p* $\implies$ *q* e $\neg$*p* $\lor$ *q*:
+
+| *p* | *q* | $\neg$*p* | $\neg$*p* $\lor$ *q* | *p* $\implies$ *q*
+| :--- | :--- | :--- | :--- | :--- |
+| V | V | F | V | V 
+| V | F | F | F | F
+| F | V | V | V | V
+| F | F | V | V | V
+
+Como a coluna correspondente a *p* $\implies$ *q* e a coluna correspondente a $\neg$*p* $\lor$ *q* possuem sempre o mesmo valor de verdade, 
+(*p* $\implies$ *q*) $\iff$ ($\neg$*p* $\lor$ *q*) é uma tautologia.
+
+Logo, (*p* $\implies$ *q*) $\equiv$ ($\neg$*p* $\lor$ *q*). $\blacksquare$
+
+***
+
+- **Exemplo 2:** Mostre que $\neg (p \lor q)$ e $\neg p \land \neg q$ são logicamente equivalentes.  
+
+    **Solução:** Tabela da verdade para $\neg (p \lor q)$ e $\neg p \land \neg q$:
+  
+| $p$ | $q$ | $p \lor q$ | $\neg(p \lor q)$ | $\neg p$ | $\neg q$ | $\neg p \land \neg q$
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| V | V | V | **F** | F | F | **F** 
+| V | F | V | **F** | F | V | **F**
+| F | V | V | **F** | V | F | **F**
+| F | F | F | **V** | V | V | **V**
+
+Uma vez que a coluna correspondente a $\neg(p \lor q)$ e a coluna correspondente a $\neg p \land \neg q$ possuem sempre o mesmo valor de verdade, 
+$\neg(p \lor q) \iff \neg p \land \neg q$ é uma tautologia.
+
+Logo, $\neg(p \lor q) \equiv \neg p \land \neg q$. $\blacksquare$
+
+A equivalência que demonstramos é uma das **Leis de De Morgan**.
+
+| Leis de De Morgan |
+| :---: |
+| $\neg(p \lor q) \equiv \neg p \land \neg q$ |
+| $\neg(p \land q) \equiv \neg p \lor \neg q$ |
+
+***
+
+- **Exemplo 3:** Mostre que $p \lor (q \land r)$ e $(p \lor q) \land (p \lor r)$ são logicamente equivalentes.
+
+    - **Solução.** Tabela da verdade para $p \lor (q \land r)$ e $(p \lor q) \land (p \lor r)$:
+
+| $p$ | $q$ | $r$ | $q \land r$ | $p \lor (q \land r)$ | $p \lor q$ | $p \lor r$ | $(p \lor q) \land (p \lor r)$ |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| V | V | V | V | **V** | V | V | **V** |
+| V | V | V | F | **V** | V | V | **V** | 
+| V | F | V | F | **V** | V | V | **V** |
+| V | F | F | F | **V** | V | V | **V** |
+| F | V | V | V | **V** | V | V | **V** |
+| F | V | F | F | **F** | V | F | **F** |
+| F | F | V | F | **F** | F | V | **F** |
+| F | F | F | F | **F** | F | F | **F** |
+
+Como as colunas correspondentes a $p \lor (q \land r)$ e $(p \lor q) \land (p \lor r)$ possuem sempre o mesmo valor de verdade,
+$p \lor (q \land r) \equiv (p \lor q) \land (p \lor r). \blacksquare$ 
+
+A equivalência que demonstramos é a **lei da distributividade da disjunção sobre a conjunção**.
+
+***
+
+- **Exemplo 4:** Em um exemplo anterior, traduzimos a seguinte sentença em linguagem natural:  
+
+    *Você não pode andar na montanha-russa se você tiver menos que 1,50m de altura, a menos que você tenha mais de 16 anos.*  
+
+    de duas formas distintas:  
+    - $r \rightarrow (q \rightarrow s)$ ou $(r \land \neg s) \rightarrow \neg q$
+
+    onde
+    - *q: Você pode andar na montanha-russa* 
+    - *r: Você tem menos que 1,50m de altura*  
+    - *s: Você tem mais de 16 anos* 
+
+    Mostre que as duas expressões proposicionais dadas como resposta acima são, de fato, equivalentes logicamente.
+
+    **Solução.** Exercício para aluno.
