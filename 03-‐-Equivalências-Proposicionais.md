@@ -200,3 +200,6 @@ A equivalência que demonstramos é a **lei da distributividade da disjunção s
     Pela lei de De Morgan, a negação é:  $\neg (p \land q) \equiv \neg p \lor \neg q$, o que se traduz em:
   
     *"Paramahansa não tem um celular ou ele não tem um computador."* $\blacksquare$
+
+# Construíndo Novas Equivalências
+
