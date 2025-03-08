@@ -278,7 +278,7 @@
 | F | F | V |
 | F | V | V |
 | V | F | F |
-| V | V | F |
+| V | V | V |
 
 - A afirmação condicional *p* → *q* é falsa quando *p* é verdadeira e *q* é falsa, e a afirmação é verdadeira caso contrário.
 
