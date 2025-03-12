@@ -85,15 +85,15 @@
 
 7. (Rosen 1.1.19) Escreva cada uma das proposições abaixo na forma *“se p, então q”* em português.  
 
-    (a) Se o vento sopra do nordeste, então neva. 
+    (a) Neva sempre que o vento sopra no Nordeste. 
  
-    (d) Se você quer chegar ao topo do monte Roraima, então é necessário andar 8 milhas.
+    (d) É necessário andar 8 quilômetros para chegar ao topo do monte Roraima.
   
-    (e) Se alguém é famoso mundialmente, então isso é suficiente para ser efetivado como professor.
+    (e) Para conseguir ser efetivado como professor, é suficiente ser famoso na universidade.
   
-    (g) Se você comprou seu aparelho de som há menos de 90 dias, então sua garantia é válida.
+    (g) Sua garantia é válida apenas se você comprou seu aparelho de som em menos de 90 dias.
   
-    (h) Se a água estiver muito fria, então Yogananda não nadará.  
+    (h) Yogananda nadará a menos que a água esteja muito fria.  
 
 8. (Rosen 1.1.23) Determine a oposta/conversa, a contrapositiva e a inversa de cada uma das proposições condicionais.  
 
