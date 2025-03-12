@@ -1,0 +1,1 @@
+# [03 - Predicados e Quantificadores](https://github.com/tnas/logica/wiki/files/lista_exercicios_03.pdf)
