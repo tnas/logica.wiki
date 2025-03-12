@@ -1,4 +1,4 @@
-# 01 - Lógica Proposicional e Aplicações
+# Lógica Proposicional e Aplicações
 
 1. (Rosen 1.1.1) Quais das sentenças abaixo são proposições? Qual o valor de verdade das que são proposições?
 
