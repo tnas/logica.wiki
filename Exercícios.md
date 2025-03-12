@@ -1,4 +1,4 @@
-# Lógica Proposicional e Aplicações
+# 01 - Lógica Proposicional e Aplicações
 
 1. (Rosen 1.1.1) Quais das sentenças abaixo são proposições? Qual o valor de verdade das que são proposições?
 
@@ -119,7 +119,7 @@
 
 *“O sistema está no estado multiusuário se, e somente se, estiver operando normalmente. Se o sistema estiver operando normalmente, o kernel está funcionando. O kernel não está funcionando ou o sistema está no modo de interrupção. Se o sistema não estiver no estado multiusuário, então está no modo de interrupção. O sistema não está no modo de interrupção.”*
 
-# Equivalências Proposicionais
+# 02 - Equivalências Proposicionais
 
 1. (Rosen 1.2.13) Utilize tabelas verdade para verificar a lei de absorção. 
  
