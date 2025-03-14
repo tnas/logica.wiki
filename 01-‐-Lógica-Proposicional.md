@@ -567,3 +567,10 @@ Expresse estas proposições usando $p$, $q$, $r$ e conectivos lógicos.
 - (d) 0 > 1 se e somente se 2 > 1
 
 4. (Rosen 1.1.28) Construa uma tabela da verdade para cada uma das proposições compostas.
+
+- (a) $p \to \neg p$
+- (b) $p \leftrightarrow \neg p$
+- (c) $p \oplus (p \lor q)$
+- (d) $(p \land q) \to (p \lor q)$
+- (e) $(q \to \neg p) \leftrightarrow (p \leftrightarrow q)
+- (f) $(p \leftrightarrow q) \oplus (q \leftarrow \neg q)
