@@ -522,3 +522,22 @@ x | y | x AND y | x OR y | x XOR y
 | AND bit a bit | 0100 |
 | OR bit a bit | 1111 |
 | XOR bit a bit | 1011 |
+
+# Exercícios
+
+1. (Rosen 1.1.6) Considere que $p$ e $q$ são proposições: 
+
+    $p$: "A eleição está decidida"
+
+    $q$: "Os votos foram contados"
+
+Expresse cada uma destas proposições compostas como uma sentença em português:
+
+- (a) $\neg p$
+- (b) $p \lor q$
+- (c) $\neg \land q$
+- (d) $q \rightarrow p$
+- (e) $\neg q \rightarrow \neg p$
+- (f) $\neg p \rightarrow \neg q$
+- (g) $\neg \leftrightarrow q$
+- (h) $\neg q \lor (\neg p \land q)$
