@@ -539,5 +539,22 @@ Expresse cada uma destas proposições compostas como uma sentença em portuguê
 - (d) $q \rightarrow p$
 - (e) $\neg q \rightarrow \neg p$
 - (f) $\neg p \rightarrow \neg q$
-- (g) $\neg \leftrightarrow q$
+- (g) $p \leftrightarrow q$
 - (h) $\neg q \lor (\neg p \land q)$
+
+2. (Rosen 1.1.10) Considere que $p$, $q$ e $r$ são as proposições:
+
+    $p$: Você tira um A no exame final
+
+    $q$: Você faz todos os exercícios deste livro
+
+    $r$: Você tira um A no exame final
+
+Expresse estas proposições usando $p$, $q$, $r$ e conectivos lógicos.
+
+- (a) Você tira um A nesta matéria, mas não faz todos os exercícios deste livro.
+- (b) Você tira um A no exame final, faz todos os exercícios deste livro e tira um A nesta matéria.
+- (c) Tirar um A nesta matéria é necessário para tirar um A no exame final.
+- (d) Você tira um A no exame final, mas não faz todos os exercícios deste livro; no entanto, tira um A nesta matéria.
+- (e) Tirar um A no exame final e fazer todos os exercícios deste livro é suficiente para tirar A nesta matéria.
+- (f) Você vai tirar um A nesta matéria se, e somente se você fizer todos os exercícios deste livro ou você tirar um A no exame final.
