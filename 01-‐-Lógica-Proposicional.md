@@ -574,3 +574,5 @@ Expresse estas proposições usando $p$, $q$, $r$ e conectivos lógicos.
 - (d) $(p \land q) \to (p \lor q)$
 - (e) $(q \to \neg p) \leftrightarrow (p \leftrightarrow q)$
 - (f) $(p \leftrightarrow q) \oplus (q \leftrightarrow \neg q)$
+
+5. (Rosen 1.1.50) Este sistema é consistente? *"Sempre que o software do sistema está sendo atualizado, os usuários não podem acessar os arquivos do sistema. Se os usuários podem acessar os arquivos do sistema, então eles podem salvar novos arquivos. Se os usuários não podem salvar novos arquivos, então o software do sistema não está sendo atualizado"*.
