@@ -548,7 +548,7 @@ Expresse cada uma destas proposições compostas como uma sentença em portuguê
 
     $q$: Você faz todos os exercícios deste livro
 
-    $r$: Você tira um A no exame final
+    $r$: Você tira um A nesta matéria
 
 Expresse estas proposições usando $p$, $q$, $r$ e conectivos lógicos.
 
