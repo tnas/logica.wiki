@@ -34,7 +34,7 @@
 
     A sentença em linguagem natural pode ser traduzida de várias formas:  
 
-    - r $\rightarrow$ (q $\rightarrow$ s) ou (r $\land$ \neg s) $\rightarrow$ \neg q  
+    - r $\rightarrow$ (q $\rightarrow$ s) ou (r $\land$ $\neg$ s) $\rightarrow$ $\neg$ q  
 
 - **Nota:** Estas não são as únicas maneiras de representar a expressão lógica, mas são maneiras válidas e equivalentes.
 
