@@ -566,3 +566,4 @@ Expresse estas proposições usando $p$, $q$, $r$ e conectivos lógicos.
 - (c) 1 + 1 = 3 se e somente se macacos puderem voar
 - (d) 0 > 1 se e somente se 2 > 1
 
+4. (Rosen 1.1.28) Construa uma tabela da verdade para cada uma das proposições compostas.
