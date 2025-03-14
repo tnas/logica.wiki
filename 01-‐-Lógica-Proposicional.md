@@ -558,3 +558,11 @@ Expresse estas proposições usando $p$, $q$, $r$ e conectivos lógicos.
 - (d) Você tira um A no exame final, mas não faz todos os exercícios deste livro; no entanto, tira um A nesta matéria.
 - (e) Tirar um A no exame final e fazer todos os exercícios deste livro é suficiente para tirar A nesta matéria.
 - (f) Você vai tirar um A nesta matéria se, e somente se você fizer todos os exercícios deste livro ou você tirar um A no exame final.
+
+3. (Rosen 1.1.12) Determine se estes bicondicionais são verdadeiros ou falsos.
+
+- (a) 2 + 2 = 4 se e somente se 1 + 1 = 2
+- (b) 1 + 1 = 2 se e somente se 2 + 3 = 4
+- (c) 1 + 1 = 3 se e somente se macacos puderem voar
+- (d) 0 > 1 se e somente se 2 > 1
+
