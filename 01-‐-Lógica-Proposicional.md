@@ -501,10 +501,6 @@ x | y | x AND y | x OR y | x XOR y
 
 ***
 
-Aqui está o texto corrigido com os acentos devidamente corrigidos:  
-
----
-
 - Uma **string de bits** é uma sequência de zero ou mais bits.  
 
     - O comprimento de uma string é o número de bits nesta string.  
