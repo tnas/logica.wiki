@@ -573,4 +573,4 @@ Expresse estas proposições usando $p$, $q$, $r$ e conectivos lógicos.
 - (c) $p \oplus (p \lor q)$
 - (d) $(p \land q) \to (p \lor q)$
 - (e) $(q \to \neg p) \leftrightarrow (p \leftrightarrow q)$
-- (f) $(p \leftrightarrow q) \oplus (q \leftarrow \neg q)$
+- (f) $(p \leftrightarrow q) \oplus (q \leftrightarrow \neg q)$
