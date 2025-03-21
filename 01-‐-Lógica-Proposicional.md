@@ -535,7 +535,7 @@ Expresse cada uma destas proposições compostas como uma sentença em portuguê
 
 - (a) $\neg p$
 - (b) $p \lor q$
-- (c) $\neg \land q$
+- (c) $\neg p \land q$
 - (d) $q \rightarrow p$
 - (e) $\neg q \rightarrow \neg p$
 - (f) $\neg p \rightarrow \neg q$
