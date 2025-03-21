@@ -354,3 +354,5 @@ Note que esta equivalência faz sentido intuitivamente: dizer que uma implicaç�
     - (d) $[(p \lor q) \land (p \to r) \land (q \to r)] \to r$
 
 2. (Rosen 1.2.16) Mostre que $p \leftrightarrow q$ e $(p \land q) \lor (\neg p \land \neg q)$ são equivalentes.
+
+3. (Rosen 1.2.20) Mostre que $\neg (p \oplus q)$ e $p \leftrightarrow q$ são logicamente equivalentes.
