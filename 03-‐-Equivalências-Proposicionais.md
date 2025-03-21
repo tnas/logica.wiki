@@ -352,3 +352,5 @@ Note que esta equivalência faz sentido intuitivamente: dizer que uma implicaç�
     - (b) $[(p \to q) \land (q \to r)] \to (p \to r)$
     - (c) $[p \land (p \to q)] \to q$
     - (d) $[(p \lor q) \land (p \to r) \land (q \to r)] \to r$
+
+2. (Rosen 1.2.16) Mostre que $p \leftrightarrow q$ e $(p \land q) \lor (\neg p \land \neg q)$ são equivalentes.
