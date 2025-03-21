@@ -83,7 +83,7 @@ A equivalência que demonstramos é uma das **Leis de De Morgan**.
 | $p$ | $q$ | $r$ | $q \land r$ | $p \lor (q \land r)$ | $p \lor q$ | $p \lor r$ | $(p \lor q) \land (p \lor r)$ |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | V | V | V | V | **V** | V | V | **V** |
-| V | V | V | F | **V** | V | V | **V** | 
+| V | V | V | V | **V** | V | V | **V** | 
 | V | F | V | F | **V** | V | V | **V** |
 | V | F | F | F | **V** | V | V | **V** |
 | F | V | V | V | **V** | V | V | **V** |
