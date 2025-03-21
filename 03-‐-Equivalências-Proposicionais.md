@@ -344,3 +344,7 @@ Note que esta equivalência faz sentido intuitivamente: dizer que uma implicaç�
     (Vocês vão revisitar essa questão no curso, no famoso problema **P vs. NP**.)  
 
 - No entanto, houve progresso no desenvolvimento de métodos para resolver problemas de satisfatibilidade que surgem em aplicações práticas, como Sudoku (que também pode ser resolvido usando satisfatibilidade!).
+
+# Exercícios
+
+1. Mostre que cada uma das proposições condicionais a seguir é uma tautologia usando tabela da verdade.
