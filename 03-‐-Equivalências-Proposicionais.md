@@ -347,4 +347,8 @@ Note que esta equivalência faz sentido intuitivamente: dizer que uma implicaç�
 
 # Exercícios
 
-1. Mostre que cada uma das proposições condicionais a seguir é uma tautologia usando tabela da verdade.
+1. (Rosen 1.2.10) Mostre que cada uma das proposições condicionais a seguir é uma tautologia usando tabela da verdade.
+    - (a) $[\neg p \land (p \lor q)] \to q$
+    - (b) $[(p \to q) \land (q \to r)] \to (p \to r)$
+    - (c) $[p \land (p \to q)] \to q$
+    - (d) $[(p \lor q) \land (p \to r) \land (q \to r)] \to r$
