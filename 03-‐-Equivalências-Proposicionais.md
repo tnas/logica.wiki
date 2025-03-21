@@ -358,4 +358,4 @@ Note que esta equivalência faz sentido intuitivamente: dizer que uma implicaç�
 3. (Rosen 1.2.20) Mostre que $\neg (p \oplus q)$ e $p \leftrightarrow q$ são logicamente equivalentes.
 
 4. (Rosen 1.2.60) Indique se a proposição a seguir é satisfazíveis ou não.
-    - (a) $(p \lor q \lor \neg r) \land (p \lor \neg q \lor \neg s) \land (p \lor \neg r \lor \neg s) \land (\neg p \lor \neg q \lor \neg s) \land (p \lor q \lor \neg s)
+    - (a) $(p \lor q \lor \neg r) \land (p \lor \neg q \lor \neg s) \land (p \lor \neg r \lor \neg s) \land (\neg p \lor \neg q \lor \neg s) \land (p \lor q \lor \neg s)$
