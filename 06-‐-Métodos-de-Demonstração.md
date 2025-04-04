@@ -1,1 +1,1 @@
-# [Slides](https://github.com/tnas/logica/wiki/files/inferencias.pdf) 
+# [Slides](https://github.com/tnas/logica/wiki/files/demonstracoes.pdf) 
