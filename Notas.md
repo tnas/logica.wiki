@@ -1,4 +1,6 @@
 # ESB
+- x: Entrega no prazo
+- $\neg$: Entrega com atraso
 
 RA | L1 | L2 | L3a | P1 |
 :---:|:---:|:---:|:---:|:---:|
