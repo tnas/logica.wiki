@@ -1,6 +1,7 @@
-# Turma ESC
 - x: Entrega no prazo
 - $\neg$: Entrega com atraso
+
+# Turma ESC
 
 RA | L1 | L2 | L3a | P1 |
 :---:|:---:|:---:|:---:|:---:|
@@ -43,3 +44,6 @@ RA | L1 | L2 | L3a | P1 |
 2025106114| x  | x  | x  |   |
 2025104741| x  | x  |   |   |
 
+# Turma ESB
+RA | L1 | L2 | L3a | P1 |
+:---:|:---:|:---:|:---:|:---:|
