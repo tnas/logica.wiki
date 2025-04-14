@@ -1,5 +1,8 @@
-- x: Entrega no prazo
-- $\neg$: Entrega com atraso
+| Símbolo | Significado |
+|:---:|:----|
+| x | Entrega no prazo e seguindo especificações |
+| $\neg$ | Entrega com atraso |
+| $\otimes$ | Entrega fora das especificações (Ex: envio de imagens em lugar de arquivo texto) |
 
 # Turma ESC
 
@@ -53,7 +56,7 @@ RA | L1 | L2 | L3a | P1 |
 2025105209| x  | x  | x  | 2,0  |
 2025105241| x  | x  | x  | 4,0  |
 2025105388| x  | x  | x  | 3,5  |
-2025105708| x  | x  | x  | 0,0  |
+2025105708| x  | x  | $\otimes$  | 0,0  |
 2018101209|   |   | x  | 1,5  |
 2025105198| x  | x  | x  | 1,0  |
 2025106152| x  | x  | x  | 2,5  |
