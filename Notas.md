@@ -1,4 +1,4 @@
-# ESB
+# Turma ESC
 - x: Entrega no prazo
 - $\neg$: Entrega com atraso
 
