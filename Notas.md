@@ -49,7 +49,7 @@ RA | L1 | L2 | L3a | P1 |
 
 # Turma ESB
 | Prova | Média | Desvio Padrão |
-|:---|:---|:---|
+|:---:|:---:|:---:|
 | 1 | 1,76 | 1,33 |
 
 RA | L1 | L2 | L3a | P1 |
