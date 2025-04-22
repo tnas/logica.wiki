@@ -3,7 +3,6 @@
 | x | Entrega no prazo e seguindo especificações |
 | $\neg$ | Entrega com atraso |
 | $\otimes$ | Entrega fora das especificações (Ex: envio de imagens em lugar de arquivo texto) |
-| APS | Nota da Prova / Valor da Prova |
 
 ## Cômputo das Notas
 
