@@ -3,6 +3,16 @@
 | x | Entrega no prazo e seguindo especificações |
 | $\neg$ | Entrega com atraso |
 | $\otimes$ | Entrega fora das especificações (Ex: envio de imagens em lugar de arquivo texto) |
+| APS | Nota da Prova / Valor da Prova |
+
+## Cômputo das Notas
+
+- **VB:** Valor do Bimestre
+- **VP:** Valor da Prova
+- **NP:** Nota da Prova
+- **NE:** Número de Exercícios Complementares
+
+$APS = \frac{NP}{VP}$
 
 # Turma ESC
 
