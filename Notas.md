@@ -60,7 +60,7 @@ RA | L1 | L2 | L3a | P1 |
 2025105454| x  | x  | x  |   |
 2025105900| x  | x  | x  |   |
 2025106114| x  | x  | x  |   |
-2025104741| x  | x  |   |   |
+2025104741| x  | x  | $\neg$  |   |
 
 # Turma ESB
 | Prova | Média | Desvio Padrão |
