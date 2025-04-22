@@ -4,7 +4,7 @@
 | $\neg$ | Entrega com atraso |
 | $\otimes$ | Entrega fora das especificações (Ex: envio de imagens em lugar de arquivo texto) |
 
-## Cômputo das Notas
+## [Calculadora de Notas](https://app.spreadshare.ca/view?id=ead1179467b5431292e8ded996357eaa)
 
 - **VB:** Valor do Bimestre (10 pts)
 - **VP:** Valor da Prova (5 pts)
@@ -12,8 +12,6 @@
 - **EC:** Número de Exercícios Complementares 
 - **EE:** Número de Exercícios Complementares Entregues
 - **NE:** Nota Final de Todos Exercícios Complementares
-
-[Calculadora de Notas](https://app.spreadshare.ca/view?id=ead1179467b5431292e8ded996357eaa)
 
 $APS = \frac{NP}{VP}$
 
