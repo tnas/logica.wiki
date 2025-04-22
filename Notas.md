@@ -4,7 +4,7 @@
 | $\neg$ | Entrega com atraso |
 | $\otimes$ | Entrega fora das especificações (Ex: envio de imagens em lugar de arquivo texto) |
 
-## [Calculadora de Notas](https://app.spreadshare.ca/view?id=ead1179467b5431292e8ded996357eaa)
+# Cômputo de Notas
 
 - **VB:** Valor do Bimestre (10 pts)
 - **VP:** Valor da Prova (5 pts)
@@ -16,6 +16,8 @@
 $APS = \frac{NP}{VP}$
 
 $NE = EE \times \frac{VB - VP - 1}{EC} \times APS$
+
+## [Calculadora de Notas](https://app.spreadshare.ca/view?id=ead1179467b5431292e8ded996357eaa)
 
 # Turma ESC
 
