@@ -21,7 +21,7 @@ $NE = EE \times \frac{VB - VP - 1}{EC} \times APS$
 
 ## [Calculadora de Notas](https://app.spreadshare.ca/view?id=ead1179467b5431292e8ded996357eaa)
 
-# Turma ESC
+## Turma ESC
 
 RA | L1 | L2 | L3a | P1 |
 :---:|:---:|:---:|:---:|:---:|
@@ -64,7 +64,7 @@ RA | L1 | L2 | L3a | P1 |
 2025106114| x  | x  | x  |   |
 2025104741| x  | x  | $\neg$  |   |
 
-# Turma ESB
+## Turma ESB
 | Prova | Média | Desvio Padrão |
 |:---:|:---:|:---:|
 | P1 | 1,76 | 1,33 |
