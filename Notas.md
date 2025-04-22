@@ -4,6 +4,13 @@
 | $\neg$ | Entrega com atraso |
 | $\otimes$ | Entrega fora das especificações (Ex: envio de imagens em lugar de arquivo texto) |
 
+- **VB:** Valor do Bimestre
+- **VP:** Valor da Prova
+- **NP:** Nota da Prova
+- **NE:** Número de Exercícios Complementares
+
+$\frac{NE}{VB - VP - 1 + 2^{VP - NP}}$
+
 # Turma ESC
 
 RA | L1 | L2 | L3a | P1 |
