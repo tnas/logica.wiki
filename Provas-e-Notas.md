@@ -15,6 +15,9 @@ $APS = \frac{2 \times NP}{VP}$
 $NB = \left\lceil \sum\limits_{i = 1}^{3}(Li) + P1 + APS \~ \right\rceil$
 
 ## Turma ESC
+| Prova | Média | Desvio Padrão |
+|:---:|:---:|:---:|
+| P1 | 1,5 | 0,34 |
 
 RA | L1 | L2 | L3 | P1 |
 :---:|:---:|:---:|:---:|:---:|
