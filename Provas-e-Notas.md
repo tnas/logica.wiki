@@ -1,17 +1,11 @@
 # [Repositório de Provas](https://www.overleaf.com/read/dcmtbmfsqgmn#b7178b)
 
-| Símbolo | Significado |
-|:---:|:----|
-| x | Entrega no prazo e seguindo especificações |
-| $\neg$ | Entrega com atraso |
-| $\otimes$ | Entrega fora das especificações (Ex: envio de imagens em lugar de arquivo texto) |
-
 # Cômputo de Notas
 
 - **Valor do Bimestre:** 10 pts
 - **Valor da Prova:** 5 pts
-- **Valor de cada Lista ($x$):** 1 pt
-- **Valor de cada Lista ($\neg$):** 0,5 pt
+- **Valor de cada Lista:** 1 pt
+- **Valor de cada Lista (em atraso):** 0,5 pt
 - **NP:** Nota da Prova
 - **VP:** Valor da Prova
 - **NB:** Nota do Bimestre
