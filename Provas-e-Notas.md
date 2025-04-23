@@ -9,10 +9,11 @@
 # Cômputo de Notas
 
 - **Valor do Bimestre:** 10 pts
-- **Valor da Prova (VP):** 5 pts
+- **Valor da Prova:** 5 pts
 - **Valor de cada Lista (x):** 1 pt
 - **Valor de cada Lista ($\neg$):** 0,5 pt
 - **NP:** Nota da Prova
+- **VP:** Valor da Prova
 
 $APS = \frac{2 \times NP}{VP}$
 
