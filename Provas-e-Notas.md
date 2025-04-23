@@ -8,18 +8,14 @@
 
 # Cômputo de Notas
 
-- **VB:** Valor do Bimestre (10 pts)
-- **VP:** Valor da Prova (5 pts)
+- **Valor do Bimestre:** 10 pts
+- **Valor da Prova (VP):** 5 pts
+- **Valor de cada Lista (x):** 1 pt
+- **Valor de cada Lista ($\neg$):** 0,5 pt
 - **NP:** Nota da Prova
-- **EC:** Número de Exercícios Complementares 
-- **EE:** Número de Exercícios Complementares Entregues
-- **NE:** Nota Final de Todos Exercícios Complementares
 
-$APS = \frac{NP}{VP}$
+$APS = \frac{2 \times NP}{VP}$
 
-$NE = EE \times \frac{VB - VP - 1}{EC} \times APS$
-
-## [Calculadora de Notas](https://app.spreadshare.ca/view?id=ead1179467b5431292e8ded996357eaa)
 
 ## Turma ESC
 
