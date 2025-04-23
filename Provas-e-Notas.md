@@ -14,13 +14,15 @@
 - **Valor de cada Lista ($\neg$):** 0,5 pt
 - **NP:** Nota da Prova
 - **VP:** Valor da Prova
+- **NB:** Nota do Bimestre
 
 $APS = \frac{2 \times NP}{VP}$
 
+$NB = \lceil \sum\limits_{i = 1}^{3}(Li) + P1 + APS \rceil$
 
 ## Turma ESC
 
-RA | L1 | L2 | L3a | P1 |
+RA | L1 | L2 | L3 | P1 |
 :---:|:---:|:---:|:---:|:---:|
 2025104785| 1,0  | 1,0  | 1,0  | 2,0  |
 2025105501| 1,0  | 1,0  | 1,0  | 0,0  |
