@@ -12,7 +12,7 @@
 
 $APS = \frac{2 \times NP}{VP}$
 
-$NB = \lceil \sum\limits_{i = 1}^{3}(Li) + P1 + APS \rceil$
+$NB = \lceil \sum\limits_{i = 1}^{3}(Li) + P1 + APS \~ \rceil$
 
 ## Turma ESC
 
