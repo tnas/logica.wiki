@@ -15,7 +15,7 @@
 
 $APS = \frac{2 \times NP}{VP}$
 
-$NB = \left\lceil NL + NP + APS \~ \right\rceil$
+$NB = \left\lceil NL + NN + APS \~ \right\rceil$
 
 ## Turma ESC
 | Prova | Média | Desvio Padrão |
