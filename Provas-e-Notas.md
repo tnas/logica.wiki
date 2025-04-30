@@ -13,9 +13,9 @@
 
 - **NB1:** Nota do Primeiro Bimestre
 
-$APS = \frac{2 \times NP}{VP}$
+$APS = \frac{2 \times NN}{VP}$
 
-$NB = \left\lceil NL + NN + APS \~ \right\rceil$
+$NB = \left[ NL + NN + APS \~ \right]$
 
 ## Turma ESC
 | Prova | Média | Desvio Padrão |
