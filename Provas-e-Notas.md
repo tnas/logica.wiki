@@ -6,10 +6,12 @@
 - **Valor da Prova:** 5 pts
 - **Valor de cada Lista:** 1 pt
 - **Valor de cada Lista (em atraso):** 0,5 pt
+- **VP:** Valor da Prova
+- **NL: Nota Total das Listas**
 - **NP:** Nota da Prova
 - **NN:** Nota da Prova Normalizada
-- **VP:** Valor da Prova
-- **NB:** Nota do Bimestre
+
+- **NB1:** Nota do Primeiro Bimestre
 
 $APS = \frac{2 \times NP}{VP}$
 
@@ -20,7 +22,7 @@ $NB = \left\lceil \sum\limits_{i = 1}^{3}(Li) + NN + APS \~ \right\rceil$
 |:---:|:---:|:---:|
 | P1 | 1,5 | 0,34 |
 
-RA | L1 | L2 | L3 | NP |
+RA | L1 | L2 | L3 | NP | APS | NL | NN | NB1 |
 :---:|:---:|:---:|:---:|:---:|
 2025104785| 1,0  | 1,0  | 1,0  | 2,5  |
 2025105501| 1,0  | 1,0  | 1,0  | 0,0  |
