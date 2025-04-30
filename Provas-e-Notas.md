@@ -18,9 +18,6 @@ $APS = \frac{2 \times NN}{VP}$
 $NB = \left[ NL + NN + APS \~ \right]$
 
 ## Turma ESC
-| Prova | Média | Desvio Padrão |
-|:---:|:---:|:---:|
-| P1 | 1,5 | 0,34 |
 
 | RA         | L1  | L2  | L3  | NP  | NN  | APS | NL  | NB1 |
 |:----------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
