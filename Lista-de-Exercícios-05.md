@@ -1,0 +1,1 @@
+# [05 - Regras de Inferência](https://github.com/tnas/logica/wiki/files/lista_exercicios_04.pdf)
