@@ -15,7 +15,7 @@
 
 $APS = \frac{2 \times NN}{VP}$
 
-$NB = \left[ NL + NN + APS \~ \right]$
+$NB1 = \left[ NL + NN + APS \~ \right]$
 
 ## Turma ESC
 
