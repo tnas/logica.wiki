@@ -1,5 +1,11 @@
 # [Repositório de Provas](https://www.overleaf.com/read/dcmtbmfsqgmn#b7178b)
 
+| Símbolo | Significado |
+|:---:|:---:|
+| x | Entregue |
+| ? | Formato inválido |
+
+
 # Turma ESC
 
 | RA         | L4  | L5  | 
