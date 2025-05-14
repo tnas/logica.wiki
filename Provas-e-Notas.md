@@ -1,23 +1,6 @@
 # [Repositório de Provas](https://www.overleaf.com/read/dcmtbmfsqgmn#b7178b)
 
-# Cômputo de Notas
-
-- **Valor do Bimestre:** 10 pts
-- **Valor da Prova:** 5 pts
-- **Valor de cada Lista:** 1 pt
-- **Valor de cada Lista (em atraso):** 0,5 pt
-- **VP:** Valor da Prova
-- **NL: Nota Total das Listas**
-- **NP:** Nota da Prova
-- **NN:** Nota da Prova Normalizada
-
-- **NB1:** Nota do Primeiro Bimestre
-
-$APS = \frac{2 \times NN}{VP}$
-
-$NB1 = \left[ NL + NN + APS \~ \right]$
-
-## Turma ESC
+# Turma ESC
 
 | RA         | L5  | L7  | 
 |:----------:|:---:|:---:|
@@ -63,7 +46,7 @@ $NB1 = \left[ NL + NN + APS \~ \right]$
 
 
 
-## Turma ESB
+# Turma ESB
 
 | RA         | L1  | L2  | L3  | NP  | NN  | APS | NL  | NB1  |
 |:----------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:----:|
